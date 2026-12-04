@@ -1,6 +1,6 @@
 # Building Nambli
 
-The editable static masters for the 1.003 visual review candidate are the twelve UFO3
+The editable static masters for the current **1.006** fonts are the twelve UFO3
 directories in `sources/ufos`. They include quadratic outlines, Unicode mapping,
 metrics, kerning and OpenType feature source. No installed font, network font
 service or binary reference font is needed to build them.
@@ -20,7 +20,7 @@ fresh output directory for another run.
 For a complete repeat-build and comparison with the committed candidate TTFs:
 
 ```sh
-python sources/build_fontmake.py --output build-verification --reference-fonts fonts/candidates/1.003/ttf --verify-reproducible
+python sources/build_fontmake.py --output build-verification --reference-fonts fonts/candidates/1.006/ttf --verify-reproducible
 ```
 
 Expect a PASS report at `build-verification/build-validation.json`, identical
@@ -33,8 +33,44 @@ editable UFO kerning and library data. There is no transplantation of compiled
 layout tables from reference binaries. `--reference-fonts` is only a validation
 input. A fixed build timestamp makes repeated builds comparable.
 
+## Current 1.006 verification and comparisons
+
+The recorded final build compares all 13,212 glyph instances to their editable
+sources, verifies lossless WOFF2 and reproduces all 24 binaries byte for byte.
+The [current evidence](../documentation/owner-refinement-1.006/STATUS.md) also
+records repertoire, canonical shaping, combining-mark attachment, clipping and
+structural checks on the changed outlines. It distinguishes these checks from
+aesthetic judgment and Google Fonts package QA.
+
+After the build above, independently compare its final three-glyph pass to the
+preserved 1.005 TTFs:
+
+```sh
+python sources/verify_owner_candidate.py --before fonts/candidates/1.005-owner/ttf --after build-verification --output build-verification/independent-audit.json --expected-version 1.006 --no-new-characters
+```
+
+The 1.005 → 1.006 scope is α, ά and ð in all twelve faces; η/ή and all other
+outlines and advance/left bearings remain exact. The published scope report
+additionally verifies unrelated GPOS structure, cmap, global metrics and
+metadata preservation. The broader 1.004 → 1.006 comparison records 510 changed
+encoded characters, 29 additions, 534 unchanged encoded characters and eight
+changed unencoded glyphs. Do not confuse those two baselines.
+
+The ready-to-open review and CSV inventories are in
+`documentation/owner-refinement-1.006/review`. Keep that directory's HTML,
+JavaScript, data and font assets together. `#latest` on
+`Nambli-Corrected-Comparison.html` compares actual 1.005 and 1.006 fonts; its
+other modes compare 1.004 and 1.006. The third column is the supplied Comfortaa
+reference, using actual available styles without simulated italic/weight.
+
+The retained baseline TTFs under `fonts/candidates/1.004-greek/ttf` and
+`fonts/candidates/1.005-owner/ttf` allow comparison regeneration. No baseline
+font is needed for the canonical source build itself.
+
+## Historical validators
+
 The following older validator applies only to preserved 1.001 fonts against the
-1.000 release; it must not be used to approve the broader visual changes in 1.002 or 1.003:
+1.000 release; it must not be used to approve the broader later visual changes:
 
 ```sh
 python sources/validate_outline_candidate.py --baseline fonts/ttf --candidate fonts/candidates/1.001/ttf --output candidate-1.001-audit.json
@@ -86,9 +122,12 @@ rejected. WARN/SKIP interpretation and Google acceptance remain separate.
 Use `--mode offline` for a separately named run when network access is absent.
 Network-related skips are then explicit. An offline run is not network QA.
 
-Fontspector 1.8.0 is both the historical baseline and the latest stable CLI
-verified on 2026-10-07; the official downloaded executable matches the baseline
-SHA-256. The package still fails stock serving checks. Local experiments must
+Fontspector 1.8.0 was the baseline and latest stable CLI verified on 2026-10-07;
+this is a dated historical observation, not a current-version claim. The old
+1.000/1.001 package failed stock serving checks. The 1.006 publication has not
+had a fresh full Google Fonts package run; do not apply the historical counts
+to the new binaries. The closed Google import PR still contains 1.001 and is
+not a 1.006 test input. Local experiments must
 use `--tool-kind patched-candidate` and a separately built executable/output;
 they do not establish an upstream fix or service rollout. See
 `documentation/google-fonts-qa/2026-10-07/REPORT.md` for the exact versions,
@@ -110,7 +149,10 @@ They use actual WOFF2 assets and compare glyph names/positions rather than
 numeric glyph IDs across renumbered subsets. Firefox and Safari/iOS are not
 claimed as tested when unavailable.
 
-## Reviewing changes against v0.7.4
+## Historical 1.000 review against v0.7.4
+
+Run this section from a separate checkout of the preserved `v1.0.0` tag.
+Its scope-specific validators are not applicable to the current 1.006 UFOs.
 
 Extract the public v0.7.4 archive to a separate directory and locate its TTF
 folder. Use that folder as the baseline (replace `BASELINE_TTF_DIRECTORY`):
@@ -126,7 +168,7 @@ exact curve geometry while ignoring redundant zero segments and contour start
 rotation. The review page lists every new or changed outline, including
 unencoded layout alternatives, with all twelve styles and language examples.
 
-To compare the latest refinement with a previously saved candidate, pass its
+To compare the historical 1.000 refinement with its previously saved candidate, pass its
 TTF directory as the baseline and add `--refinement --baseline-label previous-candidate
 --filename Nambli-Refinement-Review.html`. This includes only changed shapes,
 including unencoded alternatives. The committed refinement proof uses the

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "sourceFiles": 13296,
+  "fontFiles": 24,
+  "fontVersion": "1.006",
+  "encodedCharactersPerFace": 1073,
+  "glyphsPerFace": 1101,
+  "archives": {
+    "Nambli-1.006-Comparison.zip": "96cb4b67b68dbd03443baa38cb294b2302295c7ce88318e105f6e2ddf4a9ce9f",
+    "Nambli-1.006-review.zip": "9ef395485324704fd3b2764d708ffadfa99d8e1867b1106f260cd73ab9a1835e"
+  },
+  "checks": [
+    "Exact adopted master file hashes",
+    "Validated binary hashes and version/repertoire",
+    "Font ZIP CRC and exact contents",
+    "Review ZIP CRC and exact contents",
+    "Review font bytes and counts"
+  ]
+}

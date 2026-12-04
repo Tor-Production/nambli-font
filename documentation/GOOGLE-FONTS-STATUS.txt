@@ -1,4 +1,49 @@
-Nambli — current candidate 1.001; public release v1.0.0 remains unchanged
+Nambli — current project version 1.006; not included in Google Fonts
+
+CURRENT STATUS — 2026-12-04
+The owner authorized publishing the tested 1.006 fonts on the project website
+and updating the existing Google Fonts submission with the new files and an
+explanation of the design work. Current editable masters are sources/ufos;
+current TTF/WOFF2 distribution is fonts/candidates/1.006. There are twelve
+static styles, each with 1,073 encoded characters and 1,101 glyphs.
+The v1.0.0 tag, its release assets, legacy 1.000 directories and supplementary
+OTFs remain preserved. No new tagged release or 1.006 OTF is claimed.
+
+The existing application is https://github.com/google/fonts/issues/11082.
+It is OPEN, reopened into the icebox after the maintainer acknowledged Yurii's
+intention to continue developing the design. The earlier import PR #11086 is
+CLOSED and unmerged. Emma directed further discussion to the existing issue;
+the update does not reopen the old PR or imply an invitation to import.
+Design acceptance remains the Google Fonts team's decision.
+
+The last publicly shared design candidate was 1.003. Cumulative work through
+1.006 adds Modern Greek monotonic letters/accents/punctuation and further
+fractions, punctuation and currency signs; refines bowls, hooks, terminals,
+joins and selected diacritics; and preserves the intended m/n construction
+and original baseline/x-height alignment. No added global overshoot is included.
+The final pass corrects alpha/tonos-alpha and eth in all twelve styles while
+preserving the already revised eta/tonos-eta. Native Greek design review remains
+needed; polytonic support is not claimed.
+
+Final 1.006 source-to-TTF validation passes for all 13,212 glyph instances.
+WOFF2 conversion is lossless; all 24 font binaries repeat byte for byte.
+Repertoire, canonical shaping, attachment and changed-outline structural
+checks pass. These are not a new full Google Fonts package QA run, proof that
+every curve is optically perfect, or resolution of the historical NAM/tofu
+serving investigation. The sixteen stock failures and WARN totals below apply
+only to their explicitly dated old packages/tool versions, not to 1.006.
+
+Current changelog and review links: publication-1.006/README.md.
+Final build/audit evidence: owner-refinement-1.006/.
+The current submission update uses the existing issue; submission and CLA
+verification do not establish catalog acceptance or Google Fonts API availability.
+
+HISTORICAL RECORDS FOLLOW
+The entries below are preserved evidence for their dates and versions. Their
+uses of "current", "pending" or "latest" describe that historical point, not
+the project and upstream state recorded above.
+
+Nambli — historical candidate 1.001; public release v1.0.0
 
 CURRENT FOLLOW-UP — 2026-10-08
 The owner reviewed the final eight-contour/48-side-caron proof and instructed

@@ -1,0 +1,1938 @@
+{
+  "baseline": "1.004",
+  "candidate": "1.006",
+  "requests": [
+    {
+      "id": "R001",
+      "group": "Greek",
+      "request": "кома 037e праворуч між хвостиком і кружечком треба зробити плавний перехід",
+      "mentionedCodepoints": [
+        "U+037E"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R002",
+      "group": "Greek",
+      "request": "Літера А  0386 внутрішні кути неплавні. Є видимий перехід з різким переходом. Також я б ці кути зробив глибшими. Це стосується усіх А взагалі в шрифті де він схожий. То саме з кутами на перетину К, М, Z і N",
+      "mentionedCodepoints": [
+        "U+0386"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R003",
+      "group": "Greek",
+      "request": "омега 038f Має якісь криві лінії. Я б зробив круглішою/плавнішою, а верхушку б підігнав під наш стильований n. Це стосується усіх омега",
+      "mentionedCodepoints": [
+        "U+038F"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R004",
+      "group": "Greek",
+      "request": "У маленької a 03AD на перетині ліній з правої сторони обидві лінії випирають за один одного, і виходить зайва бульбашка. Це стосується усіх маленьких a в шрифті",
+      "mentionedCodepoints": [
+        "U+03AD"
+      ],
+      "status": "complete",
+      "resolution": "Власник підтвердив ά U+03AC. У 1.006 виправлено α/ά у всіх 12 накресленнях: кругла чаша, прибрані виступи, плавний круговий хвостик. Діакритику збережено та розташовано над новою чашею.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ],
+      "resolvedCodepoints": [
+        "U+03B1",
+        "U+03AC"
+      ]
+    },
+    {
+      "id": "R005",
+      "group": "Greek",
+      "request": "03AE має бути без палички ліворуч нагорі. Наближуй до нашої особливої n. 03B8 то саме",
+      "mentionedCodepoints": [
+        "U+03AE",
+        "U+03B8"
+      ],
+      "status": "complete",
+      "resolution": "Власник підтвердив η U+03B7. η/ή уже виправлено у 1.005; у 1.006 їхні контури, ширини та якорі збережено без змін. θ U+03B8 змінювати не потрібно.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ],
+      "resolvedCodepoints": [
+        "U+03B7",
+        "U+03AE"
+      ]
+    },
+    {
+      "id": "R006",
+      "group": "Greek",
+      "request": "03B2 має бути ближча до кирилиці \"в\"",
+      "mentionedCodepoints": [
+        "U+03B2"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R007",
+      "group": "Greek",
+      "request": "0390 двокрапка нагорі якось невідцентрована. Я не знаю чи це особливість символа, чи помилка при генерації. То саме стосується усіх двокрапок нагорі",
+      "mentionedCodepoints": [
+        "U+0390"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R008",
+      "group": "Greek",
+      "request": "то саме зауваження по комі 037e",
+      "mentionedCodepoints": [
+        "U+037E"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R009",
+      "group": "Greek",
+      "request": "ті самі зауваження по омега, двокрапкам нагорі, n (03AE etc) і маленької бета",
+      "mentionedCodepoints": [
+        "U+03AE"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R010",
+      "group": "General",
+      "request": "0023 кути на перетині дуже сильно кидаються в очі. Треба зробити їх глибшими, і трохи плавнішими переходи. То саме для перетинів на 0026",
+      "mentionedCodepoints": [
+        "U+0023",
+        "U+0026"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R011",
+      "group": "General",
+      "request": "002a зроби глибшими і плавнішими кути переходу на перетинах, а також зробии трошки ближче по сути до Comfortaa у сенсі що на краях хай лінії будуть трошки товстішими, і звудуються до центру. Зберігай тематику шрифта",
+      "mentionedCodepoints": [
+        "U+002A"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R012",
+      "group": "General",
+      "request": "Ті самі зауваження по комам. Наприклад 002c і 003b",
+      "mentionedCodepoints": [
+        "U+002C",
+        "U+003B"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R013",
+      "group": "General",
+      "request": "У одинички 0031 нагорі на перетині треба зробити глибкий кут перетину. То саме для 4 загалом, і 2 унизу. для 7 теж.",
+      "mentionedCodepoints": [
+        "U+0031"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R014",
+      "group": "General",
+      "request": "для заглавних і маленьких літер теж багато де треба зробити глибший кут. Сам визнач за патерном",
+      "mentionedCodepoints": [],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R015",
+      "group": "General",
+      "request": "Давай для нашої маленької r приберемо паличку нагорі ліворуч",
+      "mentionedCodepoints": [],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R016",
+      "group": "General",
+      "request": "у символа 00A1 занадто \"квадратні\" кінця. Вони мають бути прям напівкругом, з диаметром у товущину літери",
+      "mentionedCodepoints": [
+        "U+00A1"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R017",
+      "group": "General",
+      "request": "амперсант 00a7 у comfortaa більше підходить нашій стилістиці, тому повтори цей кружечок всередині, і зроби якусь невеличку відмінність у самволі загалом. Хоча вцілому мені подобається як це зроблено в comfortaa",
+      "mentionedCodepoints": [
+        "U+00A7"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R018",
+      "group": "General",
+      "request": "00a9 зроби дуже круглою. Навіть круглішою ніж у comfortaa",
+      "mentionedCodepoints": [
+        "U+00A9"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R019",
+      "group": "General",
+      "request": "Повтори символ 00aa",
+      "mentionedCodepoints": [
+        "U+00AA"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R020",
+      "group": "General",
+      "request": "у 00ab і 00bb зроби глибшим кут перетину",
+      "mentionedCodepoints": [
+        "U+00AB",
+        "U+00BB"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R021",
+      "group": "General",
+      "request": "00ae зроби круглішим",
+      "mentionedCodepoints": [
+        "U+00AE"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R022",
+      "group": "General",
+      "request": "00b6 кружечок має бути прям кружечком, а не овалос",
+      "mentionedCodepoints": [
+        "U+00B6"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R023",
+      "group": "General",
+      "request": "00b8 нижню частину зроби по колу, а не по овалу",
+      "mentionedCodepoints": [
+        "U+00B8"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R024",
+      "group": "General",
+      "request": "додай шрифту символі 00bc 00bd 00be",
+      "mentionedCodepoints": [
+        "U+00BC",
+        "U+00BD",
+        "U+00BE"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R025",
+      "group": "General",
+      "request": "усі знаки питання, включно із 00bf мують бути круглішими і більше відповідати стилістиці шрифту",
+      "mentionedCodepoints": [
+        "U+00BF"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R026",
+      "group": "General",
+      "request": "Усі великі С в усіх мовах мають бути набагато круглішими. У випадку з С і О взагалі прям серп від кола. то саме для 00d8",
+      "mentionedCodepoints": [
+        "U+00D8"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R027",
+      "group": "General",
+      "request": "Якась проблама у символі 00de з товщиною лінії. Виправ її. І взагалі залиш тільки півкола, щоб більше відповідати стилістиці",
+      "mentionedCodepoints": [
+        "U+00DE"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R028",
+      "group": "General",
+      "request": "00e0 прибери верхню частину палички, а внизу зроби глибший кут (виріз. як і усюди). То саме для усіх випадків де зустрічається така маленька а (включно зі 00e5 and 00e6)",
+      "mentionedCodepoints": [
+        "U+00E0",
+        "U+00E5",
+        "U+00E6"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R029",
+      "group": "General",
+      "request": "00e7 хвостир зроби від кола, а не від овалу",
+      "mentionedCodepoints": [
+        "U+00E7"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R030",
+      "group": "General",
+      "request": "у символі 00а0 нагорі паличка перетину лягає на кружечок. Підніми вище і зроби перпендикулярною до лініі яку перетинає",
+      "mentionedCodepoints": [
+        "U+00A0"
+      ],
+      "status": "complete",
+      "resolution": "Власник підтвердив ð U+00F0. У 1.006 перекладину піднято над чашею й розвернуто перпендикулярно до дотичної похилого штриха, включно з курсивами. Верхній якір діакритики піднято зі збереженням проміжку до контуру; інші якорі й ширини збережено.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ],
+      "resolvedCodepoints": [
+        "U+00F0"
+      ]
+    },
+    {
+      "id": "R031",
+      "group": "General",
+      "request": "У символі 0104 дуже погано зроблений хвостик. Має бути товстіший (ми подібне вже виправляли для тацих літер як кирилиці Ц). І так само серп зроби колос. То саме стосується 0105 0118 (тут взагалі воно в неправильній позиції в нас стоїть. Має бути праворуч), 0119, 012e, 012f, 013b. 013c, 0145, 0146, 0156, 0157, 015e, 015f, 0162, 0163,",
+      "mentionedCodepoints": [
+        "U+0104",
+        "U+0105",
+        "U+0118",
+        "U+0119",
+        "U+012E",
+        "U+012F",
+        "U+013B",
+        "U+013C",
+        "U+0145",
+        "U+0146",
+        "U+0156",
+        "U+0157",
+        "U+015E",
+        "U+015F",
+        "U+0162",
+        "U+0163"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R032",
+      "group": "General",
+      "request": "для g 011d 011f 0123 прибери паличку нагорі ліворуч",
+      "mentionedCodepoints": [
+        "U+011D",
+        "U+011F",
+        "U+0123"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R033",
+      "group": "General",
+      "request": "011e має бути круглою, а не овальною",
+      "mentionedCodepoints": [
+        "U+011E"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R034",
+      "group": "General",
+      "request": "у символі 0132 j має заходити під i",
+      "mentionedCodepoints": [
+        "U+0132"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R035",
+      "group": "General",
+      "request": "0133 зроби їх ближчими",
+      "mentionedCodepoints": [
+        "U+0133"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R036",
+      "group": "General",
+      "request": "усюди де в нас у шрифті зустрічається велика J, в неї низ має бути напівколом",
+      "mentionedCodepoints": [],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R037",
+      "group": "General",
+      "request": "для маленької j схожа ситуація по колу, але коротший серп (дуга серпу)",
+      "mentionedCodepoints": [],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R038",
+      "group": "General",
+      "request": "для 0136 хвостик унизу занадто тонкий і короткий. Зроби його частиною кола і нормальної товщини. Ну і як було сказано раніше, на перетині кути треба робити глибші. Усе те саме для 0137",
+      "mentionedCodepoints": [
+        "U+0136",
+        "U+0137"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R039",
+      "group": "General",
+      "request": "0139 верхня паличка має бути лівіше. подивись як у comfortaa",
+      "mentionedCodepoints": [
+        "U+0139"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R040",
+      "group": "General",
+      "request": "у 013a навпаки - правіше",
+      "mentionedCodepoints": [
+        "U+013A"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R041",
+      "group": "General",
+      "request": "проблеми з хвостиками по товщині і формі для 013d 013e",
+      "mentionedCodepoints": [
+        "U+013D",
+        "U+013E"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R042",
+      "group": "General",
+      "request": "для усіх маленьких латинських l унизу я б зробив чверть кола. Також зверни увагу на те як закінчуються лінії. Занадто квадратні.",
+      "mentionedCodepoints": [],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R043",
+      "group": "General",
+      "request": "Товстишим зроби зап'яту для 0149",
+      "mentionedCodepoints": [
+        "U+0149"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R044",
+      "group": "General",
+      "request": "014A 014b перероблюємо повністю. Верхівка за стилістикою шрифта, без палички. Низ зроби ближчим до comfortaa, але зверни увагу на те що серп має бути від кола, а не овалу",
+      "mentionedCodepoints": [
+        "U+014A",
+        "U+014B"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R045",
+      "group": "General",
+      "request": "0152 ліва частина має бути напівколом",
+      "mentionedCodepoints": [
+        "U+0152"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R046",
+      "group": "General",
+      "request": "В нас усюди велика R занадто широка. Ламає стилістику шрифта.",
+      "mentionedCodepoints": [],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R047",
+      "group": "General",
+      "request": "товстішою галочку у 0165",
+      "mentionedCodepoints": [
+        "U+0165"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R048",
+      "group": "General",
+      "request": "В символах 0172 0173 хвостик має бути дотичний до освновного символа, товстиший, і серп колом",
+      "mentionedCodepoints": [
+        "U+0172",
+        "U+0173"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R049",
+      "group": "General",
+      "request": "017f завиток по колу має бути, а не по овалу",
+      "mentionedCodepoints": [
+        "U+017F"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R050",
+      "group": "General",
+      "request": "0180 0182 0183 товстіша паличка перетину, і вища",
+      "mentionedCodepoints": [
+        "U+0180",
+        "U+0182",
+        "U+0183"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R051",
+      "group": "General",
+      "request": "0181 товстіший хвостик",
+      "mentionedCodepoints": [
+        "U+0181"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R052",
+      "group": "General",
+      "request": "0186 0187 має бути круглиму 0187 і 0188 хвистик дотичний до символа, а його завиток по колу",
+      "mentionedCodepoints": [
+        "U+0186",
+        "U+0187",
+        "U+0188"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R053",
+      "group": "General",
+      "request": "018a хвостик товстіший",
+      "mentionedCodepoints": [
+        "U+018A"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R054",
+      "group": "General",
+      "request": "018f має бути круглий",
+      "mentionedCodepoints": [
+        "U+018F"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R055",
+      "group": "General",
+      "request": "0191 кути перетину глибші, а внизу щось не так яз товщиною завитка. Маж бути тонкіше, і по колу",
+      "mentionedCodepoints": [
+        "U+0191"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R056",
+      "group": "General",
+      "request": "0194 внизу має бути коло",
+      "mentionedCodepoints": [
+        "U+0194"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R057",
+      "group": "General",
+      "request": "019b рисочка має бути товстіша і довша для наглідності",
+      "mentionedCodepoints": [
+        "U+019B"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R058",
+      "group": "General",
+      "request": "завиток затовстий у 019d",
+      "mentionedCodepoints": [
+        "U+019D"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R059",
+      "group": "General",
+      "request": "019F і 01a0 мають бути круглими",
+      "mentionedCodepoints": [
+        "U+019F",
+        "U+01A0"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R060",
+      "group": "General",
+      "request": "хвостик у 01a0 01A1 має бути товстіший і по колу",
+      "mentionedCodepoints": [
+        "U+01A0",
+        "U+01A1"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R061",
+      "group": "General",
+      "request": "виправ хвостик у 01AF 01b0",
+      "mentionedCodepoints": [
+        "U+01AF",
+        "U+01B0"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R062",
+      "group": "General",
+      "request": "верхній завиток у 01B3 01b4 має бути тонший",
+      "mentionedCodepoints": [
+        "U+01B3",
+        "U+01B4"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R063",
+      "group": "General",
+      "request": "глибший кут перетину в 01b7 01b8",
+      "mentionedCodepoints": [
+        "U+01B7",
+        "U+01B8"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R064",
+      "group": "General",
+      "request": "В грецькій 03с0 не треба прибирати паличку праворуч. Поверни її",
+      "mentionedCodepoints": [
+        "U+03C0"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R065",
+      "group": "General",
+      "request": "Так само з рисочкою нагорі для 03be",
+      "mentionedCodepoints": [
+        "U+03BE"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R066",
+      "group": "General",
+      "request": "Додай грецькі 03cf and 03d7",
+      "mentionedCodepoints": [
+        "U+03CF",
+        "U+03D7"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R067",
+      "group": "General",
+      "request": "в символі 040a низ має бути на одному рівні. Виглядає наче ліворуч воно нижче. А також треба прибрати цю дугу посередині. Хай буде пряма",
+      "mentionedCodepoints": [
+        "U+040A"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R068",
+      "group": "General",
+      "request": "0414 верхівку наблизь до стильованої n",
+      "mentionedCodepoints": [
+        "U+0414"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R069",
+      "group": "General",
+      "request": "Трошки скругли 041b Щоб наблизити до стилю",
+      "mentionedCodepoints": [
+        "U+041B"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R070",
+      "group": "General",
+      "request": "зроби цю дугу прямою для 041d",
+      "mentionedCodepoints": [
+        "U+041D"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R071",
+      "group": "General",
+      "request": "щось не так з лінією де вона звужується у 042f. Зміни цей дизайн, щоб відповідав, і не було цієї проблеми",
+      "mentionedCodepoints": [
+        "U+042F"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R072",
+      "group": "General",
+      "request": "0432 043c виходить дуже дивною. Треба подумати як змінити її дизайн загалом",
+      "mentionedCodepoints": [
+        "U+0432",
+        "U+043C"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R073",
+      "group": "General",
+      "request": "Вцілому по інших символах на всіх кресленнях схожі зауваження. Я впевнений що ти впораєшся знайти усі ці проблеми і виправити",
+      "mentionedCodepoints": [],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R074",
+      "group": "General",
+      "request": "Перевір чи у правильну сторону ти повернув символи 201a 201b (його ще створити треба) 201d 201e",
+      "mentionedCodepoints": [
+        "U+201A",
+        "U+201B",
+        "U+201D",
+        "U+201E"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R075",
+      "group": "General",
+      "request": "додай символ 2030 і 203c, а також валюти 20a1 20a7 20a3 20a4 20a6 20a9 20ab 20ad 20ae 20b1 20b1 20b2 20b5 20b8 20b9 20ba 20bc 20bd",
+      "mentionedCodepoints": [
+        "U+2030",
+        "U+203C",
+        "U+20A1",
+        "U+20A3",
+        "U+20A4",
+        "U+20A6",
+        "U+20A7",
+        "U+20A9",
+        "U+20AB",
+        "U+20AD",
+        "U+20AE",
+        "U+20B1",
+        "U+20B2",
+        "U+20B5",
+        "U+20B8",
+        "U+20B9",
+        "U+20BA",
+        "U+20BC",
+        "U+20BD"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R076",
+      "group": "General",
+      "request": "перевір правильність напрямку у символі 20b4",
+      "mentionedCodepoints": [
+        "U+20B4"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    },
+    {
+      "id": "R077",
+      "group": "General",
+      "request": "додай  дроби 215b 215c 215d 215e",
+      "mentionedCodepoints": [
+        "U+215B",
+        "U+215C",
+        "U+215D",
+        "U+215E"
+      ],
+      "status": "complete",
+      "resolution": "Внесено у кандидат 1.005 для всіх 12 накреслень. Візуальний результат доступний у порівнянні.",
+      "implementedFaces": [
+        "Nambli-Bold",
+        "Nambli-BoldItalic",
+        "Nambli-ExtraBold",
+        "Nambli-ExtraBoldItalic",
+        "Nambli-Italic",
+        "Nambli-Light",
+        "Nambli-LightItalic",
+        "Nambli-Medium",
+        "Nambli-MediumItalic",
+        "Nambli-Regular",
+        "Nambli-SemiBold",
+        "Nambli-SemiBoldItalic"
+      ]
+    }
+  ],
+  "sourceModulesSHA256": {
+    "greek_marks.py": "bc6ddc999038acb1f025785c66f19bf4d21c3aefd183976ac37d0693fe181178",
+    "letter_bodies.py": "54cb1aa1a0996ed44c5b867a55fb1dd616c4c86236f3d7aa7332e645879bb152",
+    "symbols.py": "7d9875ed7f04e8b700441be00041df2e7f4a1d05e2c291a4837962ee24a4d4e2",
+    "__init__.py": "a945f8924aecbc56e40005722cf998f1193522f6492aa09cdea1ea4a35befaa8",
+    "confirmed_greek.py": "e80629120d6c1f6e63d2205413b8136033c41845d641d2a7f6b1370256d64587",
+    "confirmed_eth.py": "a5e2f1854e5ca358402176512bfed91048b9946a4eadbd8d0cfb8fb56500ccb3"
+  },
+  "summary": {
+    "complete": 77,
+    "partial": 0,
+    "pending": 0
+  },
+  "statusMeaning": "Complete means implemented in the local candidate, not owner visual approval or publication.",
+  "previousCandidate": "1.005",
+  "ownerClarification": {
+    "date": "2026-12-04",
+    "confirmed": [
+      "U+03AC",
+      "U+03B7",
+      "U+00F0"
+    ]
+  }
+}

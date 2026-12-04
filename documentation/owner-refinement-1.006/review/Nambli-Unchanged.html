@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nambli 1.006 — перевірка правок</title><link rel="stylesheet" href="review.css"><style>@font-face{font-family:'b700';src:url('fonts/b700-Nambli-Bold.ttf');font-synthesis:none;}
+@font-face{font-family:'b700i';src:url('fonts/b700i-Nambli-BoldItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'b800';src:url('fonts/b800-Nambli-ExtraBold.ttf');font-synthesis:none;}
+@font-face{font-family:'b800i';src:url('fonts/b800i-Nambli-ExtraBoldItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'b400i';src:url('fonts/b400i-Nambli-Italic.ttf');font-synthesis:none;}
+@font-face{font-family:'b300';src:url('fonts/b300-Nambli-Light.ttf');font-synthesis:none;}
+@font-face{font-family:'b300i';src:url('fonts/b300i-Nambli-LightItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'b500';src:url('fonts/b500-Nambli-Medium.ttf');font-synthesis:none;}
+@font-face{font-family:'b500i';src:url('fonts/b500i-Nambli-MediumItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'b400';src:url('fonts/b400-Nambli-Regular.ttf');font-synthesis:none;}
+@font-face{font-family:'b600';src:url('fonts/b600-Nambli-SemiBold.ttf');font-synthesis:none;}
+@font-face{font-family:'b600i';src:url('fonts/b600i-Nambli-SemiBoldItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'a700';src:url('fonts/a700-Nambli-Bold.ttf');font-synthesis:none;}
+@font-face{font-family:'a700i';src:url('fonts/a700i-Nambli-BoldItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'a800';src:url('fonts/a800-Nambli-ExtraBold.ttf');font-synthesis:none;}
+@font-face{font-family:'a800i';src:url('fonts/a800i-Nambli-ExtraBoldItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'a400i';src:url('fonts/a400i-Nambli-Italic.ttf');font-synthesis:none;}
+@font-face{font-family:'a300';src:url('fonts/a300-Nambli-Light.ttf');font-synthesis:none;}
+@font-face{font-family:'a300i';src:url('fonts/a300i-Nambli-LightItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'a500';src:url('fonts/a500-Nambli-Medium.ttf');font-synthesis:none;}
+@font-face{font-family:'a500i';src:url('fonts/a500i-Nambli-MediumItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'a400';src:url('fonts/a400-Nambli-Regular.ttf');font-synthesis:none;}
+@font-face{font-family:'a600';src:url('fonts/a600-Nambli-SemiBold.ttf');font-synthesis:none;}
+@font-face{font-family:'a600i';src:url('fonts/a600i-Nambli-SemiBoldItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'c700';src:url('fonts/c700-Comfortaa-Bold.ttf');font-synthesis:none;}
+@font-face{font-family:'c300';src:url('fonts/c300-Comfortaa-Light.ttf');font-synthesis:none;}
+@font-face{font-family:'c500';src:url('fonts/c500-Comfortaa-Medium.ttf');font-synthesis:none;}
+@font-face{font-family:'c400';src:url('fonts/c400-Comfortaa-Regular.ttf');font-synthesis:none;}
+@font-face{font-family:'c600';src:url('fonts/c600-Comfortaa-SemiBold.ttf');font-synthesis:none;}
+@font-face{font-family:'p700';src:url('fonts/p700-Nambli-Bold.ttf');font-synthesis:none;}
+@font-face{font-family:'p700i';src:url('fonts/p700i-Nambli-BoldItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'p800';src:url('fonts/p800-Nambli-ExtraBold.ttf');font-synthesis:none;}
+@font-face{font-family:'p800i';src:url('fonts/p800i-Nambli-ExtraBoldItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'p400i';src:url('fonts/p400i-Nambli-Italic.ttf');font-synthesis:none;}
+@font-face{font-family:'p300';src:url('fonts/p300-Nambli-Light.ttf');font-synthesis:none;}
+@font-face{font-family:'p300i';src:url('fonts/p300i-Nambli-LightItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'p500';src:url('fonts/p500-Nambli-Medium.ttf');font-synthesis:none;}
+@font-face{font-family:'p500i';src:url('fonts/p500i-Nambli-MediumItalic.ttf');font-synthesis:none;}
+@font-face{font-family:'p400';src:url('fonts/p400-Nambli-Regular.ttf');font-synthesis:none;}
+@font-face{font-family:'p600';src:url('fonts/p600-Nambli-SemiBold.ttf');font-synthesis:none;}
+@font-face{font-family:'p600i';src:url('fonts/p600i-Nambli-SemiBoldItalic.ttf');font-synthesis:none;}</style></head>
+<body data-mode="unchanged">
+<header><div class="eyebrow">Nambli · 1.004 → 1.006 · 04.12.2026</div><h1 id="title">Перевірка правок</h1><p id="intro" class="lead"></p>
+<nav><a href="Nambli-Corrected-Comparison.html">Змінені: до / після / Comfortaa</a><a href="Nambli-Unchanged.html">Незмінені символи</a><a id="csvLink" href="Nambli-Changed.csv">Завантажити список CSV</a></nav>
+<div id="stats" class="stats"></div>
+<p class="method">Список визначено з готових TTF: контур, ширина, лівий відступ і прив’язки діакритики. «Без змін у всіх 12» означає точний збіг у кожному накресленні. Зміни лише прив’язок позначено окремо. Внутрішні альтернативи без Unicode також доступні у фільтрі.</p>
+</header>
+<main>
+<section class="controls">
+ <label>Накреслення Nambli<select id="face"></select></label>
+ <label>Comfortaa<select id="peer"><option value="auto">Найближча справжня вага</option></select></label>
+ <label>Відбір<select id="scope"></select></label>
+ <label>Набір<select id="kind"><option value="all">Символи та внутрішні гліфи</option><option value="unicode">Лише Unicode</option><option value="unencoded">Лише внутрішні гліфи</option></select></label>
+ <label>Письмо<select id="script"><option value="all">Усі</option></select></label>
+ <label>Пошук<input id="search" placeholder="Символ, U+03B2, beta, R031…"></label>
+</section>
+<div class="notice" id="peerNotice"></div>
+<div class="legend"><span class="old" id="beforeLegend">● До: Nambli 1.004</span><span class="new">● Після: Nambli 1.006</span><span class="peer">● Comfortaa 3.105</span></div>
+<div class="paging"><span id="count"></span><div><button id="prev">←</button><span id="pageInfo"></span><button id="next">→</button><select id="pageSize"><option value="48">48 на сторінці</option><option value="96">96 на сторінці</option><option value="all">Показати всі</option></select></div></div>
+<p id="loading" role="status"></p><section id="grid" class="grid"></section>
+<details><summary>Як читати порівняння й користуватися збільшенням</summary><p>Усі три колонки мають спільний масштаб em та базову лінію. Видима висота й товщина між сімействами можуть відрізнятися. Наданий набір Comfortaa 3.105 містить п’ять прямих ваг 300–700; курсив і 800 не синтезуються. Для них показано найближчу справжню вагу з поясненням.</p><p>Натисни картку: можна накласти контури, увімкнути вузли та збільшити до 6400%. Коліщатко змінює масштаб, перетягування пересуває полотно. Заповнені точки лежать на кривій, порожні — контрольні. Після збільшення повернись до звичайного розміру й перевір силует.</p><p>Якщо символа немає в Comfortaa, це прямо зазначено. Системний шрифт не підставляється. Внутрішні гліфи різних сімейств не зіставляються лише за схожою назвою.</p></details>
+<details><summary>Перелік побажань і виконаних груп</summary><div id="requirements"></div></details>
+<footer>Локальний кандидат для візуального перегляду. Контури SVG отримані безпосередньо з TTF. <a href="change-manifest.json">Повний інвентар і хеші</a> · <a href="fonts/Nambli-OFL.txt">Ліцензія Nambli</a> · <a href="fonts/Comfortaa-OFL.txt">Ліцензія Comfortaa</a>.</footer>
+</main>
+<dialog id="inspector"><div class="dialoghead"><h2 id="glyphTitle"></h2><button id="close">Закрити</button></div>
+<div class="inspecttools"><label>Вигляд<select id="view"><option value="side">Три колонки</option><option value="overlay">Накладання</option><option value="before">До</option><option value="after">Після</option><option value="comfortaa">Comfortaa</option></select></label><label>Масштаб<select id="zoom"><option>100</option><option>200</option><option>400</option><option>800</option><option>1600</option><option>3200</option><option>6400</option></select> %</label><label class="check"><input type="checkbox" id="nodes">Вузли</label><label class="check"><input type="checkbox" id="wire">Лише контур</label><label class="check"><input type="checkbox" id="guides" checked>Напрямні</label><button id="fit">Умістити</button><button id="glyphPrev">← Символ</button><button id="glyphNext">Символ →</button></div>
+<div class="legend"><span class="old" id="inspectBeforeLegend">До</span><span class="new">Після</span><span class="peer">Comfortaa</span></div><svg id="canvas" xmlns="http://www.w3.org/2000/svg" aria-label="Векторне порівняння контурів"></svg><p id="glyphInfo" class="method"></p></dialog>
+<script src="data/index.js"></script><script src="review.js"></script></body></html>

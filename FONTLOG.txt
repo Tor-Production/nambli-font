@@ -1,4 +1,38 @@
 Nambli font project
+2026-12-04 — 1.006 — current project and website update
+Published current editable UFOs and the twelve TTF/WOFF2 styles separately
+from the preserved v1.0.0 tag, legacy 1.000 directories and supplementary OTFs.
+Current distribution: fonts/candidates/1.006. No new tagged release or 1.006
+OTF build is claimed.
+
+Cumulative changes since the publicly shared 1.003 candidate:
+- Added Modern Greek monotonic letters, accents and punctuation, plus further
+  fractions, punctuation and currency signs. Each face now has 1,073 encoded
+  characters and 1,101 glyphs, up from 970 and 998. Native Greek design review
+  remains needed; polytonic coverage is not claimed.
+- Refined circular bowls, hooks, terminals and joins across Latin, Cyrillic,
+  Greek and symbols; made targeted diacritic weight and attachment corrections.
+- Preserved the original m/n construction and baseline/x-height alignment;
+  retained the distinct missing-glyph symbol and excluded global overshoot.
+- Final 1.006 corrections rebuild alpha/tonos-alpha bowls and returns and
+  raise eth's crossbar clear of the bowl, perpendicular to the neck in upright
+  and italic styles. Eta/tonos-eta retain their corrected 1.005 forms.
+
+All 13,212 editable-source glyph instances match the final TTFs; WOFF2 is
+lossless and all 24 binaries repeat byte for byte. Repertoire, normalization,
+mark attachment and changed-outline structural checks pass. These results
+are not a new full Google Fonts package QA run or curatorial acceptance.
+The existing submission issue #11082 is open in the icebox; import PR #11086 is
+closed. See documentation/publication-1.006 and owner-refinement-1.006 for
+current changes, before/after comparisons, unchanged inventory and evidence.
+
+2026-10-10 — 1.003 — visual-review candidate, historical
+Preserved the accepted contour smoothing and distinct missing-glyph shape,
+removed the added overshoot experiment and strengthened only selected side
+carons. Published candidate fonts, editable masters and three-version proofs
+for design review. The website and 1.000 release were unchanged at that time.
+See documentation/VISUAL-QUALITY-1.003.txt for the dated validation record.
+
 2026-10-08 — 1.001 — owner-approved Google Fonts candidate, unreleased
 Adopted exactly eight reviewed glyph/face contour changes and version records.
 Candidate TTF/WOFF2 files are isolated under fonts/candidates/1.001; 1.000 release

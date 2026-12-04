@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "face": "Nambli-Regular",
+  "source": "sources\\refinement-1.006\\ufos\\Nambli-Regular.ufo",
+  "output": "sources\\refinement-1.006\\ufos-final\\Nambli-Regular.ufo",
+  "inputSHA256": "77d8c125d7f2349235c77f70cba14298d7de8b7dae34d549c89662e3647bced2",
+  "inputUnchanged": true,
+  "screenedChangedGlyphs": [
+    "uni00F0",
+    "uni03AC",
+    "uni03B1"
+  ],
+  "untouchedGlyphCount": 1101,
+  "changedGlyphs": [],
+  "maximumAllowedBoundaryMovement": 2.0,
+  "crossingTolerances": [
+    0.25,
+    0.1,
+    0.05,
+    0.01
+  ],
+  "repairs": [],
+  "featuresUnchanged": true,
+  "metadataUnchanged": true,
+  "cleanGlyphPointRepresentationUnchanged": true,
+  "outlinePreservationScope": "Clean glyphs retain exact points. All contours inside a structurally repaired glyph may be recompiled within the two-unit whole-outline bound.",
+  "elapsedSeconds": 22.48
+}
