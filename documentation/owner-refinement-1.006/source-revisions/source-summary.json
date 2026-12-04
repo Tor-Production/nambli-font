@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "baselineUnchanged": true,
+  "baselineSHA256": "2681fe8ab20d347e0047bef2050ab2c14db2a52299f1a36646d4c47cabbc2cad",
+  "faces": [
+    {
+      "face": "Nambli-Bold",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 9.56
+    },
+    {
+      "face": "Nambli-BoldItalic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 9.34
+    },
+    {
+      "face": "Nambli-ExtraBold",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 9.53
+    },
+    {
+      "face": "Nambli-ExtraBoldItalic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 9.95
+    },
+    {
+      "face": "Nambli-Italic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 10.0
+    },
+    {
+      "face": "Nambli-Light",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 10.38
+    },
+    {
+      "face": "Nambli-LightItalic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 10.14
+    },
+    {
+      "face": "Nambli-Medium",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 9.78
+    },
+    {
+      "face": "Nambli-MediumItalic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 10.08
+    },
+    {
+      "face": "Nambli-Regular",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 10.05
+    },
+    {
+      "face": "Nambli-SemiBold",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 9.8
+    },
+    {
+      "face": "Nambli-SemiBoldItalic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "elapsedSeconds": 10.08
+    }
+  ]
+}

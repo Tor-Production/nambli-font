@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0397" format="2">
+  <advance width="684"/>
+  <unicode hex="0397"/>
+  <outline>
+    <contour>
+      <point x="638" y="70" type="line"/>
+      <point x="638" y="59"/>
+      <point x="638" y="35"/>
+      <point x="627" y="15"/>
+      <point x="607" y="3"/>
+      <point x="582" y="-2"/>
+      <point x="557" y="2"/>
+      <point x="537" y="14"/>
+      <point x="531" y="24" type="qcurve"/>
+      <point x="525" y="34"/>
+      <point x="525" y="59"/>
+      <point x="525" y="70" type="qcurve"/>
+      <point x="525" y="290" type="line"/>
+      <point x="525" y="295"/>
+      <point x="522" y="306"/>
+      <point x="515" y="314"/>
+      <point x="509" y="314" type="qcurve"/>
+      <point x="175" y="314" type="line"/>
+      <point x="169" y="314"/>
+      <point x="162" y="306"/>
+      <point x="159" y="295"/>
+      <point x="159" y="290" type="qcurve"/>
+      <point x="159" y="70" type="line"/>
+      <point x="159" y="59"/>
+      <point x="159" y="34"/>
+      <point x="153" y="24" type="qcurve"/>
+      <point x="147" y="14"/>
+      <point x="127" y="2"/>
+      <point x="102" y="-2"/>
+      <point x="77" y="3"/>
+      <point x="57" y="15"/>
+      <point x="46" y="35"/>
+      <point x="46" y="59"/>
+      <point x="46" y="70" type="qcurve"/>
+      <point x="46" y="670" type="line"/>
+      <point x="46" y="681"/>
+      <point x="46" y="705"/>
+      <point x="57" y="725"/>
+      <point x="77" y="737"/>
+      <point x="102" y="742"/>
+      <point x="127" y="738"/>
+      <point x="147" y="726"/>
+      <point x="153" y="716" type="qcurve"/>
+      <point x="159" y="706"/>
+      <point x="159" y="681"/>
+      <point x="159" y="670" type="qcurve"/>
+      <point x="159" y="450" type="line"/>
+      <point x="159" y="445"/>
+      <point x="162" y="434"/>
+      <point x="169" y="426"/>
+      <point x="175" y="426" type="qcurve"/>
+      <point x="509" y="426" type="line"/>
+      <point x="515" y="426"/>
+      <point x="522" y="434"/>
+      <point x="525" y="445"/>
+      <point x="525" y="450" type="qcurve"/>
+      <point x="525" y="670" type="line"/>
+      <point x="525" y="681"/>
+      <point x="525" y="706"/>
+      <point x="531" y="716" type="qcurve"/>
+      <point x="537" y="726"/>
+      <point x="557" y="738"/>
+      <point x="582" y="742"/>
+      <point x="607" y="737"/>
+      <point x="627" y="725"/>
+      <point x="638" y="705"/>
+      <point x="638" y="681"/>
+      <point x="638" y="670" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.nambli.snapshot.leftSideBearing</key>
+      <integer>46</integer>
+    </dict>
+  </lib>
+</glyph>

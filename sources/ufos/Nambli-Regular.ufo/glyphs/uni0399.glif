@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0399" format="2">
+  <advance width="378"/>
+  <unicode hex="0399"/>
+  <outline>
+    <contour>
+      <point x="120" y="0" type="line"/>
+      <point x="110" y="0"/>
+      <point x="86" y="0"/>
+      <point x="66" y="10"/>
+      <point x="56" y="32"/>
+      <point x="56" y="58"/>
+      <point x="64" y="83"/>
+      <point x="77" y="94"/>
+      <point x="94" y="98"/>
+      <point x="112" y="99"/>
+      <point x="129" y="105"/>
+      <point x="139" y="118"/>
+      <point x="139" y="131" type="qcurve"/>
+      <point x="139" y="609" type="line"/>
+      <point x="139" y="622"/>
+      <point x="129" y="635"/>
+      <point x="112" y="641"/>
+      <point x="94" y="642"/>
+      <point x="77" y="646"/>
+      <point x="64" y="657"/>
+      <point x="56" y="682"/>
+      <point x="56" y="708"/>
+      <point x="66" y="730"/>
+      <point x="86" y="740"/>
+      <point x="110" y="740"/>
+      <point x="120" y="740" type="qcurve"/>
+      <point x="258" y="740" type="line"/>
+      <point x="268" y="740"/>
+      <point x="292" y="740"/>
+      <point x="312" y="730"/>
+      <point x="322" y="708"/>
+      <point x="322" y="682"/>
+      <point x="314" y="657"/>
+      <point x="301" y="646"/>
+      <point x="284" y="642"/>
+      <point x="266" y="641"/>
+      <point x="249" y="635"/>
+      <point x="239" y="622"/>
+      <point x="239" y="609" type="qcurve"/>
+      <point x="239" y="131" type="line"/>
+      <point x="239" y="118"/>
+      <point x="249" y="105"/>
+      <point x="266" y="99"/>
+      <point x="284" y="98"/>
+      <point x="301" y="94"/>
+      <point x="314" y="83"/>
+      <point x="322" y="58"/>
+      <point x="322" y="32"/>
+      <point x="312" y="10"/>
+      <point x="292" y="0"/>
+      <point x="268" y="0"/>
+      <point x="258" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.nambli.snapshot.leftSideBearing</key>
+      <integer>56</integer>
+    </dict>
+  </lib>
+</glyph>

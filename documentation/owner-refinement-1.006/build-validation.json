@@ -1,0 +1,365 @@
+{
+  "status": "PASS",
+  "faces": 12,
+  "glyphsCompared": 13212,
+  "shapingComparisons": 0,
+  "scope": "Self-contained editable UFO to Fontmake TTF build, verified directly against the UFO source.",
+  "referenceComparison": null,
+  "results": [
+    {
+      "face": "Nambli-Bold",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "28ab0af37ad78abee3816ad4f3aff0578315497efefd1edee58c08778958cbbb"
+    },
+    {
+      "face": "Nambli-BoldItalic",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "aa674113081ea2ff956945a2c03bdcd192d24bc1a50460a35820464501d0dd1a"
+    },
+    {
+      "face": "Nambli-ExtraBold",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "cca514112b485caa6cc6682d88d414b6f27c6702b32b1e666656c67e38626d7b"
+    },
+    {
+      "face": "Nambli-ExtraBoldItalic",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "5e8265cd69b2bc2661ee484c0f3ba949168a9ec6d95bd42b924f727f18ed0c5f"
+    },
+    {
+      "face": "Nambli-Italic",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "0054db615a6475a3dea07a618ba2a6a30ece71ad446275a05ebdc75fbab656a2"
+    },
+    {
+      "face": "Nambli-Light",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "7e613c946ebb833182222b81e29cfb061c9d5ecccd06c9c098ef0e1b588f34f7"
+    },
+    {
+      "face": "Nambli-LightItalic",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "bfd5cb577e66e91a8761bedb04319846f9b1d865db49ae374ad26dd2e09fc62c"
+    },
+    {
+      "face": "Nambli-Medium",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "dfce22392833588fb55a71b24b08f048f857ac19ef8c86a5a648fe3e3afe78d1"
+    },
+    {
+      "face": "Nambli-MediumItalic",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "38f04b440041f8f08797d8ec6729a6a77d9f0bdd05909c39f1c4579906312397"
+    },
+    {
+      "face": "Nambli-Regular",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "725e6dde73fda18c92b350f1a3d76bacee20322c6cefc76e7c090a98987b2a42"
+    },
+    {
+      "face": "Nambli-SemiBold",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "866061c1ebef32302565fad4e1cae300ad8ea2b67d62a79a1559ec19cef6d0f1"
+    },
+    {
+      "face": "Nambli-SemiBoldItalic",
+      "status": "PASS",
+      "glyphs": 1101,
+      "encodedCharacters": 1073,
+      "exactNormalizedQuadraticOutlines": 1101,
+      "exactMetrics": 1101,
+      "sourceKerningPairs": 267,
+      "textualFeaturesMatch": true,
+      "sha256": "96afcba8609ef91c7e34012d3b68e6c6a6fb74091ee0234ecb783594a597fd69"
+    }
+  ],
+  "notClaimed": [
+    "Google Fonts acceptance or all Fontspector checks passed",
+    "Previous-release binary equivalence unless a reference comparison is included",
+    "Visual design approval",
+    "A variable font or interpolation-compatible masters",
+    "Complete parametric Python design pipeline reproduction"
+  ],
+  "licenseFile": {
+    "name": "OFL.txt",
+    "sha256": "64839c62885a8cb1fb22c54b4aa373e8582613c087ed36d0b412faadb8c2a7ea"
+  },
+  "woff2": [
+    {
+      "font": "Nambli-Bold.woff2",
+      "sha256": "7b354644292019ec25598e25b28a5f4cead4d3fae47c82982577810eaeeaa29d",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-BoldItalic.woff2",
+      "sha256": "ca70f65aa84265af57ca9b50be01ec7e57812a3900328db76879a0cdd2337247",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-ExtraBold.woff2",
+      "sha256": "41f55341bdb964ccb000d44a2b59ae328d5922b64b17bde11d68f3270e683119",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-ExtraBoldItalic.woff2",
+      "sha256": "19af08ceb9e3d58444a62f29c3c049ea30b0c929a309985a3e636b8af49f9a1e",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-Italic.woff2",
+      "sha256": "3329bad1fa201803e5ca3ac6b870cd86d23a61b6b03f960b21d510e0807c7f8a",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-Light.woff2",
+      "sha256": "f102965511e46cf760709e1ff685c99d6bf5980e40d5ed5031976f096a555011",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-LightItalic.woff2",
+      "sha256": "a2630689e9f5cd487565a0f3ae33cb2ad7b468798da5b886fa50fc1f38701082",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-Medium.woff2",
+      "sha256": "96b63f74084f2a9a3380f599762cd269901b07b898c07540d6549327016b5203",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-MediumItalic.woff2",
+      "sha256": "e5a22b8ea63b6da20c1c7c7db2da58c01edcd787271a8442e865081ceede0741",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-Regular.woff2",
+      "sha256": "b8d51b0ac34671cec5b48544962c1c2d8893c34d7504ec7ff1689042120294e6",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-SemiBold.woff2",
+      "sha256": "ace7e927aadfcbf203bd47f8ec52f2c5003a2a4355607751bb9a305cfcbac8d2",
+      "status": "PASS"
+    },
+    {
+      "font": "Nambli-SemiBoldItalic.woff2",
+      "sha256": "5dfedd74f38afaf2c21b1015b94fb0ed21140e393fe2c0f6fac80427cfce7f80",
+      "status": "PASS"
+    }
+  ],
+  "toolVersions": {
+    "fontmake": "3.12.1",
+    "ufo2ft": "3.9.1",
+    "fonttools": "4.66.1",
+    "uharfbuzz": "0.56.3",
+    "brotli": "1.2.0"
+  },
+  "sourceDateEpoch": 1791331200,
+  "sourceImportValidation": [],
+  "buildFlags": [
+    "-o",
+    "ttf",
+    "--output-dir",
+    "[output-directory]",
+    "--keep-overlaps",
+    "--keep-direction",
+    "--ttf-curves",
+    "keep-quad",
+    "--no-production-names",
+    "--no-autohint",
+    "--no-generate-GDEF",
+    "--feature-writer",
+    "None",
+    "--validate-ufo"
+  ],
+  "reproducibility": {
+    "status": "PASS",
+    "fonts": [
+      {
+        "font": "Nambli-Bold.ttf",
+        "sha256": "28ab0af37ad78abee3816ad4f3aff0578315497efefd1edee58c08778958cbbb",
+        "repeatSHA256": "28ab0af37ad78abee3816ad4f3aff0578315497efefd1edee58c08778958cbbb"
+      },
+      {
+        "font": "Nambli-Bold.woff2",
+        "sha256": "7b354644292019ec25598e25b28a5f4cead4d3fae47c82982577810eaeeaa29d",
+        "repeatSHA256": "7b354644292019ec25598e25b28a5f4cead4d3fae47c82982577810eaeeaa29d"
+      },
+      {
+        "font": "Nambli-BoldItalic.ttf",
+        "sha256": "aa674113081ea2ff956945a2c03bdcd192d24bc1a50460a35820464501d0dd1a",
+        "repeatSHA256": "aa674113081ea2ff956945a2c03bdcd192d24bc1a50460a35820464501d0dd1a"
+      },
+      {
+        "font": "Nambli-BoldItalic.woff2",
+        "sha256": "ca70f65aa84265af57ca9b50be01ec7e57812a3900328db76879a0cdd2337247",
+        "repeatSHA256": "ca70f65aa84265af57ca9b50be01ec7e57812a3900328db76879a0cdd2337247"
+      },
+      {
+        "font": "Nambli-ExtraBold.ttf",
+        "sha256": "cca514112b485caa6cc6682d88d414b6f27c6702b32b1e666656c67e38626d7b",
+        "repeatSHA256": "cca514112b485caa6cc6682d88d414b6f27c6702b32b1e666656c67e38626d7b"
+      },
+      {
+        "font": "Nambli-ExtraBold.woff2",
+        "sha256": "41f55341bdb964ccb000d44a2b59ae328d5922b64b17bde11d68f3270e683119",
+        "repeatSHA256": "41f55341bdb964ccb000d44a2b59ae328d5922b64b17bde11d68f3270e683119"
+      },
+      {
+        "font": "Nambli-ExtraBoldItalic.ttf",
+        "sha256": "5e8265cd69b2bc2661ee484c0f3ba949168a9ec6d95bd42b924f727f18ed0c5f",
+        "repeatSHA256": "5e8265cd69b2bc2661ee484c0f3ba949168a9ec6d95bd42b924f727f18ed0c5f"
+      },
+      {
+        "font": "Nambli-ExtraBoldItalic.woff2",
+        "sha256": "19af08ceb9e3d58444a62f29c3c049ea30b0c929a309985a3e636b8af49f9a1e",
+        "repeatSHA256": "19af08ceb9e3d58444a62f29c3c049ea30b0c929a309985a3e636b8af49f9a1e"
+      },
+      {
+        "font": "Nambli-Italic.ttf",
+        "sha256": "0054db615a6475a3dea07a618ba2a6a30ece71ad446275a05ebdc75fbab656a2",
+        "repeatSHA256": "0054db615a6475a3dea07a618ba2a6a30ece71ad446275a05ebdc75fbab656a2"
+      },
+      {
+        "font": "Nambli-Italic.woff2",
+        "sha256": "3329bad1fa201803e5ca3ac6b870cd86d23a61b6b03f960b21d510e0807c7f8a",
+        "repeatSHA256": "3329bad1fa201803e5ca3ac6b870cd86d23a61b6b03f960b21d510e0807c7f8a"
+      },
+      {
+        "font": "Nambli-Light.ttf",
+        "sha256": "7e613c946ebb833182222b81e29cfb061c9d5ecccd06c9c098ef0e1b588f34f7",
+        "repeatSHA256": "7e613c946ebb833182222b81e29cfb061c9d5ecccd06c9c098ef0e1b588f34f7"
+      },
+      {
+        "font": "Nambli-Light.woff2",
+        "sha256": "f102965511e46cf760709e1ff685c99d6bf5980e40d5ed5031976f096a555011",
+        "repeatSHA256": "f102965511e46cf760709e1ff685c99d6bf5980e40d5ed5031976f096a555011"
+      },
+      {
+        "font": "Nambli-LightItalic.ttf",
+        "sha256": "bfd5cb577e66e91a8761bedb04319846f9b1d865db49ae374ad26dd2e09fc62c",
+        "repeatSHA256": "bfd5cb577e66e91a8761bedb04319846f9b1d865db49ae374ad26dd2e09fc62c"
+      },
+      {
+        "font": "Nambli-LightItalic.woff2",
+        "sha256": "a2630689e9f5cd487565a0f3ae33cb2ad7b468798da5b886fa50fc1f38701082",
+        "repeatSHA256": "a2630689e9f5cd487565a0f3ae33cb2ad7b468798da5b886fa50fc1f38701082"
+      },
+      {
+        "font": "Nambli-Medium.ttf",
+        "sha256": "dfce22392833588fb55a71b24b08f048f857ac19ef8c86a5a648fe3e3afe78d1",
+        "repeatSHA256": "dfce22392833588fb55a71b24b08f048f857ac19ef8c86a5a648fe3e3afe78d1"
+      },
+      {
+        "font": "Nambli-Medium.woff2",
+        "sha256": "96b63f74084f2a9a3380f599762cd269901b07b898c07540d6549327016b5203",
+        "repeatSHA256": "96b63f74084f2a9a3380f599762cd269901b07b898c07540d6549327016b5203"
+      },
+      {
+        "font": "Nambli-MediumItalic.ttf",
+        "sha256": "38f04b440041f8f08797d8ec6729a6a77d9f0bdd05909c39f1c4579906312397",
+        "repeatSHA256": "38f04b440041f8f08797d8ec6729a6a77d9f0bdd05909c39f1c4579906312397"
+      },
+      {
+        "font": "Nambli-MediumItalic.woff2",
+        "sha256": "e5a22b8ea63b6da20c1c7c7db2da58c01edcd787271a8442e865081ceede0741",
+        "repeatSHA256": "e5a22b8ea63b6da20c1c7c7db2da58c01edcd787271a8442e865081ceede0741"
+      },
+      {
+        "font": "Nambli-Regular.ttf",
+        "sha256": "725e6dde73fda18c92b350f1a3d76bacee20322c6cefc76e7c090a98987b2a42",
+        "repeatSHA256": "725e6dde73fda18c92b350f1a3d76bacee20322c6cefc76e7c090a98987b2a42"
+      },
+      {
+        "font": "Nambli-Regular.woff2",
+        "sha256": "b8d51b0ac34671cec5b48544962c1c2d8893c34d7504ec7ff1689042120294e6",
+        "repeatSHA256": "b8d51b0ac34671cec5b48544962c1c2d8893c34d7504ec7ff1689042120294e6"
+      },
+      {
+        "font": "Nambli-SemiBold.ttf",
+        "sha256": "866061c1ebef32302565fad4e1cae300ad8ea2b67d62a79a1559ec19cef6d0f1",
+        "repeatSHA256": "866061c1ebef32302565fad4e1cae300ad8ea2b67d62a79a1559ec19cef6d0f1"
+      },
+      {
+        "font": "Nambli-SemiBold.woff2",
+        "sha256": "ace7e927aadfcbf203bd47f8ec52f2c5003a2a4355607751bb9a305cfcbac8d2",
+        "repeatSHA256": "ace7e927aadfcbf203bd47f8ec52f2c5003a2a4355607751bb9a305cfcbac8d2"
+      },
+      {
+        "font": "Nambli-SemiBoldItalic.ttf",
+        "sha256": "96afcba8609ef91c7e34012d3b68e6c6a6fb74091ee0234ecb783594a597fd69",
+        "repeatSHA256": "96afcba8609ef91c7e34012d3b68e6c6a6fb74091ee0234ecb783594a597fd69"
+      },
+      {
+        "font": "Nambli-SemiBoldItalic.woff2",
+        "sha256": "5dfedd74f38afaf2c21b1015b94fb0ed21140e393fe2c0f6fac80427cfce7f80",
+        "repeatSHA256": "5dfedd74f38afaf2c21b1015b94fb0ed21140e393fe2c0f6fac80427cfce7f80"
+      }
+    ]
+  }
+}

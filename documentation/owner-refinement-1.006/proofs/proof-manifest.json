@@ -1,0 +1,226 @@
+{
+  "status": "PASS",
+  "faces": 12,
+  "rasterizer": "Pillow / FreeType",
+  "pillowVersion": "12.3.0",
+  "freeTypeVersion": "2.14.3",
+  "characters": [
+    "α",
+    "ά",
+    "ð",
+    "η",
+    "ή"
+  ],
+  "proofs": [
+    {
+      "face": "Nambli-Bold",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-Bold.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-Bold.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-Bold-Comparison.png",
+      "beforeSHA256": "9265a115f072a97d5a05eb8edb801ea699dbc352977bdd5578db6a861afee2ac",
+      "afterSHA256": "28ab0af37ad78abee3816ad4f3aff0578315497efefd1edee58c08778958cbbb",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-BoldItalic",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-BoldItalic.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-BoldItalic.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-BoldItalic-Comparison.png",
+      "beforeSHA256": "afa30595fff8de688e45f7abe5835ba79607d2c7fd846dc452a7ce39b05d12b0",
+      "afterSHA256": "aa674113081ea2ff956945a2c03bdcd192d24bc1a50460a35820464501d0dd1a",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-ExtraBold",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-ExtraBold.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-ExtraBold.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-ExtraBold-Comparison.png",
+      "beforeSHA256": "a7e0473473c4068b7965b735424b983263dbade73e241b86e614b2353d254d84",
+      "afterSHA256": "cca514112b485caa6cc6682d88d414b6f27c6702b32b1e666656c67e38626d7b",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-ExtraBoldItalic",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-ExtraBoldItalic.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-ExtraBoldItalic.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-ExtraBoldItalic-Comparison.png",
+      "beforeSHA256": "33e39edf701afe7070940c73e3b93734976fcab1626d0e615b5e1c16d8b9397d",
+      "afterSHA256": "5e8265cd69b2bc2661ee484c0f3ba949168a9ec6d95bd42b924f727f18ed0c5f",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-Italic",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-Italic.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-Italic.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-Italic-Comparison.png",
+      "beforeSHA256": "782b9a2cd7c4cd7a149338de3f932f3be7032206a27d5499afb261eb3e43b8d8",
+      "afterSHA256": "0054db615a6475a3dea07a618ba2a6a30ece71ad446275a05ebdc75fbab656a2",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-Light",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-Light.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-Light.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-Light-Comparison.png",
+      "beforeSHA256": "a070a24dd403f8fd07b3c859daf48fd24fc8cfa82acad2a5995ed2148bd5578d",
+      "afterSHA256": "7e613c946ebb833182222b81e29cfb061c9d5ecccd06c9c098ef0e1b588f34f7",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-LightItalic",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-LightItalic.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-LightItalic.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-LightItalic-Comparison.png",
+      "beforeSHA256": "c0a6818cea83ba0470a345fb5f8795fdf070b6acf3144ad29198a0a284eb9d81",
+      "afterSHA256": "bfd5cb577e66e91a8761bedb04319846f9b1d865db49ae374ad26dd2e09fc62c",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-Medium",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-Medium.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-Medium.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-Medium-Comparison.png",
+      "beforeSHA256": "8060d2f68a7710b285a76c2b73bc85c1c376e4cefb829c15f302d05f971ea8fb",
+      "afterSHA256": "dfce22392833588fb55a71b24b08f048f857ac19ef8c86a5a648fe3e3afe78d1",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-MediumItalic",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-MediumItalic.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-MediumItalic.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-MediumItalic-Comparison.png",
+      "beforeSHA256": "8c5083453b42abb9178156d8249eb129ee73181cf73c98e72a9f9c2acc552430",
+      "afterSHA256": "38f04b440041f8f08797d8ec6729a6a77d9f0bdd05909c39f1c4579906312397",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-Regular",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-Regular.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-Regular.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-Regular-Comparison.png",
+      "beforeSHA256": "d8692324b65d9ded3bf3077f2693d269c25fe56273e4440b4171e88422d24e60",
+      "afterSHA256": "725e6dde73fda18c92b350f1a3d76bacee20322c6cefc76e7c090a98987b2a42",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-SemiBold",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-SemiBold.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-SemiBold.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-SemiBold-Comparison.png",
+      "beforeSHA256": "cb4e10f8074f55933e779dcdf86a61aa9dcc52a104481a9ae7212f2a6689e5c4",
+      "afterSHA256": "866061c1ebef32302565fad4e1cae300ad8ea2b67d62a79a1559ec19cef6d0f1",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    },
+    {
+      "face": "Nambli-SemiBoldItalic",
+      "before": "[local-refinement-worktree]\\fonts\\candidates\\1.005-owner\\ttf\\Nambli-SemiBoldItalic.ttf",
+      "after": "[local-refinement-worktree]\\build-owner-final-1.006\\Nambli-SemiBoldItalic.ttf",
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Nambli-SemiBoldItalic-Comparison.png",
+      "beforeSHA256": "9814df979d1025d5b95a744e6e9745de13d2b15d63561b5bb947601ad7d5af8f",
+      "afterSHA256": "96afcba8609ef91c7e34012d3b68e6c6a6fb74091ee0234ecb783594a597fd69",
+      "fontSizePixels": 420,
+      "changedCharacters": [
+        "α",
+        "ά",
+        "ð"
+      ],
+      "etaAndEtaTonosUnchanged": true
+    }
+  ],
+  "detailProofs": [
+    {
+      "face": "Light",
+      "character": "α",
+      "fontSizePixels": 1200,
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Light-U03B1-1200px.png",
+      "afterSHA256": "7e613c946ebb833182222b81e29cfb061c9d5ecccd06c9c098ef0e1b588f34f7"
+    },
+    {
+      "face": "Light",
+      "character": "ð",
+      "fontSizePixels": 1200,
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\Light-U00F0-1200px.png",
+      "afterSHA256": "7e613c946ebb833182222b81e29cfb061c9d5ecccd06c9c098ef0e1b588f34f7"
+    },
+    {
+      "face": "ExtraBoldItalic",
+      "character": "α",
+      "fontSizePixels": 1200,
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\ExtraBoldItalic-U03B1-1200px.png",
+      "afterSHA256": "5e8265cd69b2bc2661ee484c0f3ba949168a9ec6d95bd42b924f727f18ed0c5f"
+    },
+    {
+      "face": "ExtraBoldItalic",
+      "character": "ð",
+      "fontSizePixels": 1200,
+      "png": "[local-refinement-worktree]\\documentation\\owner-refinement-1.006\\proofs\\ExtraBoldItalic-U00F0-1200px.png",
+      "afterSHA256": "5e8265cd69b2bc2661ee484c0f3ba949168a9ec6d95bd42b924f727f18ed0c5f"
+    }
+  ]
+}

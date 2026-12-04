@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "reviewDirectory": "documentation/owner-refinement-1.006/review",
+  "baseline": "1.004",
+  "candidate": "1.006",
+  "previousCandidate": "1.005",
+  "previousCounts": {
+    "changed": 507,
+    "added": 29,
+    "unchanged": 537
+  },
+  "currentCounts": {
+    "changed": 510,
+    "added": 29,
+    "unchanged": 534
+  },
+  "recomputedLatest": [
+    "U+00F0",
+    "U+03AC",
+    "U+03B1"
+  ],
+  "inputSha256": {
+    "script": "2e9910ad6d1ded0bcc67c9b5f87c4bbd4006d365c2b7005a5be464b807fc033a",
+    "ui": "acb17745d2af9dbbf7807a67640cbaf2c7a56fd363e7bffec89fc24738c90457",
+    "manifest": "45183d4f3199b17664613b4bbe013e89d24779712f1fd714df2db79c5d2f8e86",
+    "index": "b172e22f83d056c4d75e4d63ad2d1aa299349dfaa37fab31872805803a8660d9"
+  },
+  "assertions": [
+    "Actual packaged index.js matches the manifest",
+    "Hash latest selects the previous-candidate filter",
+    "Exact real latest set",
+    "Versioned page title",
+    "Latest set in a300",
+    "Latest set in a300i",
+    "Latest set in a400",
+    "Latest set in a400i",
+    "Latest set in a500",
+    "Latest set in a500i",
+    "Latest set in a600",
+    "Latest set in a600i",
+    "Latest set in a700",
+    "Latest set in a700i",
+    "Latest set in a800",
+    "Latest set in a800i",
+    "Independent 1.005 counts: 507 changed, 29 added, 537 unchanged",
+    "Independent 1.006 counts: 510 changed, 29 added, 534 unchanged",
+    "Independent latest diff is exactly eth and alpha with/without tonos",
+    "Eta and eta-tonos unchanged from 1.005",
+    "Latest before switches to previous 1.005",
+    "Latest before uses actual previous glyph data",
+    "Latest main and inspector legends agree",
+    "After is versioned 1.006",
+    "Latest annotations identify 1.005",
+    "All existing scope options retained",
+    "Added filter unchanged",
+    "Selected filter unchanged",
+    "Latest selected filter",
+    "All original-baseline changes retained",
+    "All changes restore actual original before data",
+    "Original before legend restored",
+    "Hash-change shortcut works",
+    "Default is all changes, not latest",
+    "Unchanged page remains original-baseline partition",
+    "No previous candidate keeps legacy default and filters",
+    "Zoom retains pointer under letterboxing",
+    "Pan still follows pixels"
+  ],
+  "scope": "Actual packaged final review assets, Node VM DOM stub, no browser or localhost access; not a browser layout inspection"
+}
