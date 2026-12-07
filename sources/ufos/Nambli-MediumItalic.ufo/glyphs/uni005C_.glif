@@ -4,22 +4,20 @@
   <unicode hex="005C"/>
   <outline>
     <contour>
-      <point x="366" y="-90" type="qcurve"/>
-      <point x="143" y="764" type="line"/>
-      <point x="139" y="779"/>
-      <point x="148" y="801"/>
-      <point x="166" y="818"/>
-      <point x="189" y="827"/>
-      <point x="212" y="826"/>
-      <point x="229" y="815"/>
-      <point x="233" y="800" type="qcurve"/>
-      <point x="457" y="-54" type="line"/>
+      <point x="366" y="-89" type="qcurve" smooth="yes"/>
+      <point x="143" y="762" type="line" smooth="yes"/>
+      <point x="139" y="780"/>
+      <point x="159" y="815"/>
+      <point x="177" y="822" type="qcurve" smooth="yes"/>
+      <point x="196" y="830"/>
+      <point x="229" y="816"/>
+      <point x="233" y="799" type="qcurve" smooth="yes"/>
+      <point x="456" y="-52" type="line" smooth="yes"/>
       <point x="461" y="-69"/>
-      <point x="452" y="-91"/>
-      <point x="434" y="-108"/>
-      <point x="411" y="-117"/>
-      <point x="387" y="-116"/>
-      <point x="370" y="-105"/>
+      <point x="441" y="-105"/>
+      <point x="422" y="-113" type="qcurve" smooth="yes"/>
+      <point x="403" y="-120"/>
+      <point x="370" y="-106"/>
     </contour>
   </outline>
   <lib>

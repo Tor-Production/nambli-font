@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "version": "1.011",
+  "faces": 12,
+  "source": "sources/ufos",
+  "scope": "Independent Fontmake compilation from canonical UFOs, without reference-font input to the compiler. All 12 resulting TTF hashes match the approved published TTFs exactly; all 12 independently encoded WOFF2 hashes also match. Full canonical source validation is performed by verify_publication_1_011.py.",
+  "reproducibility": {
+    "status": "PASS",
+    "fonts": [
+      {
+        "font": "ttf/Nambli-Bold.ttf",
+        "sha256": "8467d60eebcfaedab5a10897d42ec5bd5be5f113e736a0cc80ffb804b29e5eee",
+        "repeatSHA256": "8467d60eebcfaedab5a10897d42ec5bd5be5f113e736a0cc80ffb804b29e5eee"
+      },
+      {
+        "font": "ttf/Nambli-BoldItalic.ttf",
+        "sha256": "a211b7742d3935b34eaef7c1e49817d398fd7956a0ca94c90111d6f2ddf98eb7",
+        "repeatSHA256": "a211b7742d3935b34eaef7c1e49817d398fd7956a0ca94c90111d6f2ddf98eb7"
+      },
+      {
+        "font": "ttf/Nambli-ExtraBold.ttf",
+        "sha256": "9987fd1e68346e94579f20151d18b3184782667cbb99b425cc6d5a5a246c5111",
+        "repeatSHA256": "9987fd1e68346e94579f20151d18b3184782667cbb99b425cc6d5a5a246c5111"
+      },
+      {
+        "font": "ttf/Nambli-ExtraBoldItalic.ttf",
+        "sha256": "6f9436e6a5b424f16a2c05984995e45a73f874b32a4e1ee17cf59c3f436c1397",
+        "repeatSHA256": "6f9436e6a5b424f16a2c05984995e45a73f874b32a4e1ee17cf59c3f436c1397"
+      },
+      {
+        "font": "ttf/Nambli-Italic.ttf",
+        "sha256": "d100c8c6752644f6d345fc70b05c3cd2e15bdf629c15afcc0fdaf74fab681177",
+        "repeatSHA256": "d100c8c6752644f6d345fc70b05c3cd2e15bdf629c15afcc0fdaf74fab681177"
+      },
+      {
+        "font": "ttf/Nambli-Light.ttf",
+        "sha256": "04177553b04179dc7f8eac01e7d7f1c671a83b6ee741ee716fa61f34b45902b6",
+        "repeatSHA256": "04177553b04179dc7f8eac01e7d7f1c671a83b6ee741ee716fa61f34b45902b6"
+      },
+      {
+        "font": "ttf/Nambli-LightItalic.ttf",
+        "sha256": "22a0f21742cdc4f5f1d5bd6986b1955d604eb4c0a16582952ca96c659c66c4a9",
+        "repeatSHA256": "22a0f21742cdc4f5f1d5bd6986b1955d604eb4c0a16582952ca96c659c66c4a9"
+      },
+      {
+        "font": "ttf/Nambli-Medium.ttf",
+        "sha256": "f3cf05511f819aca886b13287aac0f94d1d65ad53ef4551cd665754c2dd21531",
+        "repeatSHA256": "f3cf05511f819aca886b13287aac0f94d1d65ad53ef4551cd665754c2dd21531"
+      },
+      {
+        "font": "ttf/Nambli-MediumItalic.ttf",
+        "sha256": "30f8c316ff87157509e9342ea052d4f6b2d14119cc7367cd8624b4aedc678cd3",
+        "repeatSHA256": "30f8c316ff87157509e9342ea052d4f6b2d14119cc7367cd8624b4aedc678cd3"
+      },
+      {
+        "font": "ttf/Nambli-Regular.ttf",
+        "sha256": "d589b502370bb48862b9895a677eaf4021a0ed8b6c1c14ffd2c70e462be9c7ec",
+        "repeatSHA256": "d589b502370bb48862b9895a677eaf4021a0ed8b6c1c14ffd2c70e462be9c7ec"
+      },
+      {
+        "font": "ttf/Nambli-SemiBold.ttf",
+        "sha256": "88626f8534ab1973b88a6bf01ef632da4ca0794f7d04636ddf246d937502d5ab",
+        "repeatSHA256": "88626f8534ab1973b88a6bf01ef632da4ca0794f7d04636ddf246d937502d5ab"
+      },
+      {
+        "font": "ttf/Nambli-SemiBoldItalic.ttf",
+        "sha256": "dfba81f6b465a1eeca4d25455954345fdd9543f96e11e911adadc1b1b9969b0e",
+        "repeatSHA256": "dfba81f6b465a1eeca4d25455954345fdd9543f96e11e911adadc1b1b9969b0e"
+      },
+      {
+        "font": "webfonts/Nambli-Bold.woff2",
+        "sha256": "f0fe4832873d386701e2cf109c271bb170b1f4d81c521aea361cb3a1fb3615b2",
+        "repeatSHA256": "f0fe4832873d386701e2cf109c271bb170b1f4d81c521aea361cb3a1fb3615b2"
+      },
+      {
+        "font": "webfonts/Nambli-BoldItalic.woff2",
+        "sha256": "519c02a99e5f1c3e3ebff3aead245792de3d121edcc39a9947b0c1d1e57c6bf0",
+        "repeatSHA256": "519c02a99e5f1c3e3ebff3aead245792de3d121edcc39a9947b0c1d1e57c6bf0"
+      },
+      {
+        "font": "webfonts/Nambli-ExtraBold.woff2",
+        "sha256": "4cd86a2be48609db717c2b366656b31f2639c462a372282146aee80741ba92c6",
+        "repeatSHA256": "4cd86a2be48609db717c2b366656b31f2639c462a372282146aee80741ba92c6"
+      },
+      {
+        "font": "webfonts/Nambli-ExtraBoldItalic.woff2",
+        "sha256": "cb8805c0532432e63538d71883837bd427094c4a8c55aff62d5c5a3f61f719f1",
+        "repeatSHA256": "cb8805c0532432e63538d71883837bd427094c4a8c55aff62d5c5a3f61f719f1"
+      },
+      {
+        "font": "webfonts/Nambli-Italic.woff2",
+        "sha256": "f69b114617cfde82cfd6641c5411e3b9c4fb166e596e9901e585320e0d7dd5be",
+        "repeatSHA256": "f69b114617cfde82cfd6641c5411e3b9c4fb166e596e9901e585320e0d7dd5be"
+      },
+      {
+        "font": "webfonts/Nambli-Light.woff2",
+        "sha256": "e69775035a8a281893091a753172c421f810a060935483f6aa97301a03f67214",
+        "repeatSHA256": "e69775035a8a281893091a753172c421f810a060935483f6aa97301a03f67214"
+      },
+      {
+        "font": "webfonts/Nambli-LightItalic.woff2",
+        "sha256": "484aeeb06250dca654aee4b847ea3ee969ae7d69e56d1e541d2be4130b53556f",
+        "repeatSHA256": "484aeeb06250dca654aee4b847ea3ee969ae7d69e56d1e541d2be4130b53556f"
+      },
+      {
+        "font": "webfonts/Nambli-Medium.woff2",
+        "sha256": "c6fd38ea669b88b2832ac7f25f1647cb77ff4adb3daf56037282b5f617893bf6",
+        "repeatSHA256": "c6fd38ea669b88b2832ac7f25f1647cb77ff4adb3daf56037282b5f617893bf6"
+      },
+      {
+        "font": "webfonts/Nambli-MediumItalic.woff2",
+        "sha256": "311a308bba33420fea60cc242f24055926176a335924475cd508b24aff9df882",
+        "repeatSHA256": "311a308bba33420fea60cc242f24055926176a335924475cd508b24aff9df882"
+      },
+      {
+        "font": "webfonts/Nambli-Regular.woff2",
+        "sha256": "75d315fb073074f450f2b9f7e307103312968279831f94014b9f99c838cb808d",
+        "repeatSHA256": "75d315fb073074f450f2b9f7e307103312968279831f94014b9f99c838cb808d"
+      },
+      {
+        "font": "webfonts/Nambli-SemiBold.woff2",
+        "sha256": "0f8b43cada78454bb422d9c600724b99d9e3ce3fdb3ec2edb8e3a2c199f6a37d",
+        "repeatSHA256": "0f8b43cada78454bb422d9c600724b99d9e3ce3fdb3ec2edb8e3a2c199f6a37d"
+      },
+      {
+        "font": "webfonts/Nambli-SemiBoldItalic.woff2",
+        "sha256": "38de0ad4c370904e88f443c5ef6078c0d735fe684e39da8887f141f89731efac",
+        "repeatSHA256": "38de0ad4c370904e88f443c5ef6078c0d735fe684e39da8887f141f89731efac"
+      }
+    ]
+  },
+  "sourceDateEpoch": 1791331200,
+  "buildFlags": [
+    "-o",
+    "ttf",
+    "--keep-overlaps",
+    "--keep-direction",
+    "--ttf-curves",
+    "keep-quad",
+    "--no-production-names",
+    "--no-autohint",
+    "--no-generate-GDEF",
+    "--feature-writer",
+    "None",
+    "--validate-ufo"
+  ],
+  "toolVersions": {
+    "fontmake": "3.12.1",
+    "ufo2ft": "3.9.1",
+    "fonttools": "4.66.1",
+    "uharfbuzz": "0.56.3",
+    "brotli": "1.2.0"
+  }
+}

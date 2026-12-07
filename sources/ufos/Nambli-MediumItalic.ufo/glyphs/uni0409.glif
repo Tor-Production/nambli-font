@@ -4,107 +4,99 @@
   <unicode hex="0409"/>
   <outline>
     <contour>
-      <point x="677" y="669" type="qcurve"/>
-      <point x="649" y="510" type="line"/>
-      <point x="648" y="502"/>
-      <point x="657" y="493"/>
-      <point x="669" y="493"/>
-      <point x="682" y="498"/>
-      <point x="695" y="505"/>
-      <point x="701" y="507" type="qcurve"/>
-      <point x="719" y="513"/>
-      <point x="739" y="518" type="qcurve"/>
-      <point x="779" y="528"/>
-      <point x="863" y="518"/>
-      <point x="898" y="501" type="qcurve"/>
-      <point x="933" y="484"/>
-      <point x="982" y="430"/>
-      <point x="1010" y="361"/>
-      <point x="1015" y="285"/>
-      <point x="996" y="205"/>
-      <point x="952" y="126"/>
-      <point x="892" y="65"/>
-      <point x="822" y="24"/>
-      <point x="748" y="2"/>
-      <point x="674" y="0"/>
-      <point x="606" y="17"/>
-      <point x="549" y="55"/>
-      <point x="506" y="113"/>
-      <point x="496" y="153" type="qcurve"/>
-      <point x="490" y="177"/>
-      <point x="486" y="234"/>
-      <point x="491" y="262" type="qcurve"/>
+      <point x="677" y="669" type="qcurve" smooth="yes"/>
+      <point x="649" y="510" type="line" smooth="yes"/>
+      <point x="648" y="503"/>
+      <point x="653" y="498" type="qcurve"/>
+      <point x="658" y="491"/>
+      <point x="675" y="495"/>
+      <point x="692" y="504"/>
+      <point x="699" y="506" type="qcurve"/>
+      <point x="710" y="510"/>
+      <point x="731" y="516"/>
+      <point x="742" y="519" type="qcurve"/>
+      <point x="783" y="528"/>
+      <point x="866" y="517"/>
+      <point x="900" y="500" type="qcurve" smooth="yes"/>
+      <point x="944" y="478"/>
+      <point x="998" y="404"/>
+      <point x="1017" y="311"/>
+      <point x="1000" y="211"/>
+      <point x="973" y="163" type="qcurve" smooth="yes"/>
+      <point x="942" y="108"/>
+      <point x="853" y="36"/>
+      <point x="751" y="0"/>
+      <point x="651" y="2"/>
+      <point x="563" y="40"/>
+      <point x="502" y="114"/>
+      <point x="492" y="170" type="qcurve" smooth="yes"/>
+      <point x="488" y="192"/>
+      <point x="487" y="238"/>
+      <point x="491" y="262" type="qcurve" smooth="yes"/>
       <point x="550" y="593" type="line"/>
-      <point x="551" y="599"/>
-      <point x="549" y="604"/>
+      <point x="551" y="601"/>
       <point x="547" y="607" type="qcurve"/>
-      <point x="543" y="613"/>
-      <point x="529" y="614"/>
-      <point x="513" y="608"/>
-      <point x="497" y="600"/>
-      <point x="491" y="597" type="qcurve"/>
+      <point x="541" y="615"/>
+      <point x="521" y="612"/>
+      <point x="499" y="601"/>
+      <point x="491" y="597" type="qcurve" smooth="yes"/>
       <point x="450" y="577"/>
-      <point x="381" y="513"/>
-      <point x="352" y="477" type="qcurve"/>
-      <point x="316" y="431"/>
-      <point x="257" y="332"/>
-      <point x="206" y="229"/>
-      <point x="182" y="177" type="qcurve"/>
-      <point x="168" y="148"/>
-      <point x="141" y="89"/>
-      <point x="125" y="60" type="qcurve"/>
-      <point x="120" y="51"/>
-      <point x="110" y="32"/>
-      <point x="103" y="24" type="qcurve"/>
-      <point x="95" y="15"/>
-      <point x="72" y="3"/>
-      <point x="48" y="-1"/>
-      <point x="27" y="4"/>
-      <point x="19" y="12" type="qcurve"/>
-      <point x="12" y="19"/>
-      <point x="3" y="43"/>
-      <point x="6" y="63"/>
-      <point x="18" y="87"/>
-      <point x="32" y="115"/>
-      <point x="47" y="142"/>
-      <point x="51" y="150" type="qcurve"/>
-      <point x="79" y="206"/>
-      <point x="133" y="322"/>
-      <point x="193" y="435"/>
-      <point x="230" y="488" type="qcurve"/>
-      <point x="255" y="525"/>
-      <point x="314" y="595"/>
-      <point x="348" y="625" type="qcurve"/>
-      <point x="389" y="661"/>
-      <point x="480" y="712"/>
-      <point x="577" y="740"/>
-      <point x="627" y="740" type="qcurve"/>
-      <point x="654" y="740"/>
-      <point x="677" y="724"/>
-      <point x="681" y="692"/>
+      <point x="382" y="515"/>
+      <point x="354" y="479" type="qcurve" smooth="yes"/>
+      <point x="303" y="416"/>
+      <point x="228" y="275"/>
+      <point x="195" y="205" type="qcurve" smooth="yes"/>
+      <point x="178" y="168"/>
+      <point x="143" y="94"/>
+      <point x="124" y="58" type="qcurve" smooth="yes"/>
+      <point x="119" y="49"/>
+      <point x="109" y="30"/>
+      <point x="101" y="22" type="qcurve" smooth="yes"/>
+      <point x="89" y="10"/>
+      <point x="57" y="-1"/>
+      <point x="27" y="3"/>
+      <point x="17" y="14" type="qcurve" smooth="yes"/>
+      <point x="10" y="22"/>
+      <point x="3" y="44"/>
+      <point x="5" y="56" type="qcurve"/>
+      <point x="7" y="65"/>
+      <point x="19" y="92"/>
+      <point x="36" y="123"/>
+      <point x="51" y="151"/>
+      <point x="56" y="161" type="qcurve" smooth="yes"/>
+      <point x="94" y="237"/>
+      <point x="167" y="393"/>
+      <point x="215" y="466" type="qcurve" smooth="yes"/>
+      <point x="242" y="506"/>
+      <point x="302" y="582"/>
+      <point x="337" y="616" type="qcurve" smooth="yes"/>
+      <point x="378" y="653"/>
+      <point x="473" y="709"/>
+      <point x="576" y="740"/>
+      <point x="627" y="740" type="qcurve" smooth="yes"/>
+      <point x="665" y="740"/>
+      <point x="683" y="705"/>
     </contour>
     <contour>
-      <point x="895" y="319" type="qcurve"/>
-      <point x="890" y="339"/>
-      <point x="865" y="375"/>
-      <point x="849" y="387" type="qcurve"/>
-      <point x="825" y="405"/>
-      <point x="775" y="413"/>
-      <point x="723" y="402"/>
-      <point x="675" y="375"/>
-      <point x="635" y="335"/>
-      <point x="608" y="287"/>
-      <point x="599" y="233"/>
-      <point x="606" y="205" type="qcurve"/>
-      <point x="613" y="175"/>
-      <point x="648" y="135"/>
-      <point x="697" y="115"/>
-      <point x="752" y="115"/>
-      <point x="807" y="135"/>
-      <point x="856" y="175"/>
-      <point x="874" y="205" type="qcurve"/>
-      <point x="890" y="232"/>
-      <point x="902" y="291"/>
+      <point x="895" y="319" type="qcurve" smooth="yes"/>
+      <point x="890" y="338"/>
+      <point x="869" y="370"/>
+      <point x="855" y="382" type="qcurve" smooth="yes"/>
+      <point x="829" y="404"/>
+      <point x="768" y="414"/>
+      <point x="707" y="396"/>
+      <point x="653" y="357"/>
+      <point x="614" y="302"/>
+      <point x="598" y="238"/>
+      <point x="606" y="205" type="qcurve" smooth="yes"/>
+      <point x="616" y="166"/>
+      <point x="667" y="122"/>
+      <point x="736" y="112"/>
+      <point x="808" y="134"/>
+      <point x="869" y="188"/>
+      <point x="886" y="229" type="qcurve" smooth="yes"/>
+      <point x="895" y="252"/>
+      <point x="900" y="298"/>
     </contour>
   </outline>
   <lib>

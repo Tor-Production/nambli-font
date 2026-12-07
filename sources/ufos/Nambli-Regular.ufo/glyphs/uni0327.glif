@@ -3,141 +3,49 @@
   <unicode hex="0327"/>
   <outline>
     <contour>
-      <point x="-34" y="29" type="line"/>
-      <point x="-33" y="31"/>
-      <point x="-31" y="34"/>
-      <point x="-29" y="37"/>
-      <point x="-27" y="39" type="qcurve"/>
-      <point x="-26" y="40"/>
-      <point x="-23" y="42"/>
-      <point x="-20" y="44"/>
-      <point x="-17" y="46"/>
-      <point x="-15" y="47" type="qcurve"/>
-      <point x="-13" y="48"/>
-      <point x="-10" y="49"/>
-      <point x="-6" y="50"/>
-      <point x="-4" y="50" type="qcurve"/>
-      <point x="-2" y="50"/>
-      <point x="0" y="50" type="qcurve"/>
-      <point x="1" y="50"/>
-      <point x="3" y="50" type="qcurve"/>
-      <point x="5" y="50"/>
-      <point x="9" y="49"/>
-      <point x="12" y="48"/>
-      <point x="16" y="47"/>
-      <point x="19" y="45"/>
-      <point x="22" y="43"/>
-      <point x="25" y="41"/>
-      <point x="27" y="39" type="qcurve"/>
-      <point x="28" y="38"/>
-      <point x="30" y="35"/>
-      <point x="32" y="32"/>
-      <point x="34" y="29"/>
-      <point x="35" y="27" type="qcurve"/>
-      <point x="36" y="25"/>
-      <point x="37" y="22"/>
-      <point x="38" y="18"/>
-      <point x="38" y="16" type="qcurve"/>
-      <point x="38" y="14"/>
-      <point x="38" y="12" type="qcurve"/>
-      <point x="38" y="11"/>
-      <point x="38" y="9" type="qcurve"/>
-      <point x="38" y="7"/>
-      <point x="37" y="3"/>
-      <point x="36" y="0"/>
-      <point x="35" y="-4"/>
+      <point x="14" y="-80" type="qcurve" smooth="yes"/>
+      <point x="-28" y="-80" type="line" smooth="yes"/>
+      <point x="-37" y="-80"/>
+      <point x="-45" y="-76" type="qcurve"/>
+      <point x="-52" y="-72"/>
+      <point x="-57" y="-66" type="qcurve"/>
+      <point x="-62" y="-61"/>
+      <point x="-64" y="-53" type="qcurve"/>
+      <point x="-67" y="-46"/>
+      <point x="-66" y="-39" type="qcurve" smooth="yes"/>
+      <point x="-65" y="-31"/>
+      <point x="-62" y="-25" type="qcurve" smooth="yes"/>
+      <point x="-34" y="29" type="line" smooth="yes"/>
+      <point x="-26" y="43"/>
+      <point x="4" y="53"/>
+      <point x="17" y="46" type="qcurve" smooth="yes"/>
+      <point x="31" y="38"/>
+      <point x="41" y="8"/>
       <point x="34" y="-5" type="qcurve"/>
       <point x="34" y="-6" type="line"/>
-      <point x="34" y="-7"/>
-      <point x="37" y="-6"/>
-      <point x="40" y="-7" type="qcurve"/>
-      <point x="61" y="-14"/>
-      <point x="81" y="-27" type="qcurve"/>
-      <point x="111" y="-50"/>
+      <point x="65" y="-11"/>
+      <point x="112" y="-54"/>
+      <point x="120" y="-86" type="qcurve" smooth="yes"/>
       <point x="130" y="-122"/>
-      <point x="116" y="-156" type="qcurve"/>
       <point x="101" y="-191"/>
+      <point x="69" y="-210" type="qcurve" smooth="yes"/>
       <point x="37" y="-228"/>
       <point x="-37" y="-219"/>
-      <point x="-64" y="-192" type="qcurve"/>
-      <point x="-65" y="-191"/>
-      <point x="-68" y="-188"/>
-      <point x="-70" y="-185"/>
-      <point x="-71" y="-182"/>
-      <point x="-72" y="-180" type="qcurve"/>
-      <point x="-73" y="-178"/>
-      <point x="-74" y="-174"/>
-      <point x="-75" y="-171"/>
-      <point x="-75" y="-169" type="qcurve"/>
-      <point x="-75" y="-167"/>
-      <point x="-75" y="-165" type="qcurve"/>
-      <point x="-75" y="-163"/>
-      <point x="-75" y="-162" type="qcurve"/>
-      <point x="-75" y="-160"/>
-      <point x="-74" y="-156"/>
-      <point x="-73" y="-152"/>
-      <point x="-71" y="-149"/>
-      <point x="-70" y="-146"/>
-      <point x="-68" y="-143"/>
-      <point x="-66" y="-141" type="qcurve"/>
-      <point x="-65" y="-140"/>
-      <point x="-63" y="-137"/>
-      <point x="-60" y="-135"/>
-      <point x="-57" y="-133"/>
-      <point x="-55" y="-132" type="qcurve"/>
-      <point x="-53" y="-131"/>
-      <point x="-50" y="-129"/>
-      <point x="-46" y="-128"/>
-      <point x="-44" y="-128" type="qcurve"/>
-      <point x="-43" y="-128"/>
-      <point x="-39" y="-127"/>
-      <point x="-37" y="-127" type="qcurve"/>
-      <point x="-35" y="-127"/>
-      <point x="-31" y="-128"/>
-      <point x="-30" y="-128" type="qcurve"/>
-      <point x="-28" y="-128"/>
-      <point x="-24" y="-129"/>
-      <point x="-21" y="-131"/>
-      <point x="-19" y="-132" type="qcurve"/>
-      <point x="-17" y="-133"/>
-      <point x="-14" y="-135"/>
-      <point x="-13" y="-136" type="qcurve"/>
-      <point x="-12" y="-137"/>
+      <point x="-64" y="-192" type="qcurve" smooth="yes"/>
+      <point x="-75" y="-181"/>
+      <point x="-75" y="-150"/>
+      <point x="-64" y="-138" type="qcurve" smooth="yes"/>
+      <point x="-53" y="-127"/>
+      <point x="-21" y="-127"/>
       <point x="-10" y="-138" type="qcurve"/>
       <point x="-2" y="-147"/>
       <point x="21" y="-150"/>
-      <point x="31" y="-144" type="qcurve"/>
+      <point x="31" y="-144" type="qcurve" smooth="yes"/>
       <point x="41" y="-138"/>
       <point x="50" y="-117"/>
+      <point x="47" y="-105" type="qcurve" smooth="yes"/>
       <point x="44" y="-94"/>
-      <point x="35" y="-87" type="qcurve"/>
       <point x="26" y="-80"/>
-      <point x="14" y="-80" type="qcurve"/>
-      <point x="-28" y="-80" type="line"/>
-      <point x="-37" y="-80"/>
-      <point x="-45" y="-76" type="qcurve"/>
-      <point x="-47" y="-75"/>
-      <point x="-50" y="-73"/>
-      <point x="-53" y="-71"/>
-      <point x="-55" y="-69" type="qcurve"/>
-      <point x="-56" y="-68"/>
-      <point x="-58" y="-65"/>
-      <point x="-60" y="-62"/>
-      <point x="-62" y="-59"/>
-      <point x="-63" y="-57" type="qcurve"/>
-      <point x="-64" y="-55"/>
-      <point x="-65" y="-52"/>
-      <point x="-66" y="-48"/>
-      <point x="-66" y="-46" type="qcurve"/>
-      <point x="-66" y="-44"/>
-      <point x="-66" y="-42" type="qcurve"/>
-      <point x="-66" y="-41"/>
-      <point x="-66" y="-39" type="qcurve"/>
-      <point x="-66" y="-37"/>
-      <point x="-65" y="-33"/>
-      <point x="-64" y="-30"/>
-      <point x="-63" y="-26"/>
-      <point x="-62" y="-25" type="qcurve"/>
     </contour>
   </outline>
   <lib>

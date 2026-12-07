@@ -4,26 +4,22 @@
   <unicode hex="2022"/>
   <outline>
     <contour>
-      <point x="292" y="285"/>
-      <point x="284" y="261"/>
-      <point x="269" y="240"/>
-      <point x="248" y="225"/>
-      <point x="224" y="217"/>
-      <point x="196" y="217"/>
-      <point x="172" y="225"/>
-      <point x="151" y="240"/>
-      <point x="136" y="261"/>
-      <point x="128" y="285"/>
-      <point x="128" y="313"/>
-      <point x="136" y="337"/>
-      <point x="151" y="358"/>
-      <point x="172" y="373"/>
-      <point x="196" y="381"/>
-      <point x="224" y="381"/>
-      <point x="248" y="373"/>
-      <point x="269" y="358"/>
-      <point x="284" y="337"/>
-      <point x="292" y="313"/>
+      <point x="292" y="299" type="qcurve" smooth="yes"/>
+      <point x="292" y="276"/>
+      <point x="270" y="239"/>
+      <point x="233" y="217"/>
+      <point x="210" y="217" type="qcurve" smooth="yes"/>
+      <point x="187" y="217"/>
+      <point x="150" y="239"/>
+      <point x="128" y="276"/>
+      <point x="128" y="299" type="qcurve" smooth="yes"/>
+      <point x="128" y="322"/>
+      <point x="150" y="359"/>
+      <point x="187" y="381"/>
+      <point x="210" y="381" type="qcurve" smooth="yes"/>
+      <point x="233" y="381"/>
+      <point x="270" y="359"/>
+      <point x="292" y="322"/>
     </contour>
   </outline>
   <lib>

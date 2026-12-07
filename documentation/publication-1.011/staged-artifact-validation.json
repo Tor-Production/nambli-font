@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "Exact staged Git blob SHA-256 versus approved source/font/review/proof manifests; verifies newline preservation in portable assets.",
+  "gitBlobsCompared": 13348,
+  "sourceFiles": 13308,
+  "fontBinaries": 24,
+  "archives": 2,
+  "reviewAssets": 5,
+  "nativeProofImages": 8,
+  "packageChecksumFile": 1
+}

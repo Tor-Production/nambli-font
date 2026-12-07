@@ -1,3 +1,31 @@
+Nambli - current project version 1.011; not included in Google Fonts
+
+CURRENT UPDATE - 2026-12-08
+The owner authorized publication of the reviewed 1.011 family on the project
+website and GitHub and requested a description in the existing Google Fonts
+submission. Current canonical sources: sources/ufos. Current distribution:
+fonts/candidates/1.011. Twelve styles, 1,074 encoded characters and 1,102 glyphs
+per style. Version 1.006 was the previously published project/website update.
+
+Since 1.006: further outline/node cleanup; targeted Latin, IPA, Greek, Cyrillic,
+punctuation and diacritic corrections; added U+0252. Final 1.011 adopts selected
+comma variant 10 for 30 symbols in all 12 styles. The rounded design language, characteristic m/n construction and
+baseline/x-height alignment are retained without added global overshoot.
+Changelog, scope, reproducible checks and limits: publication-1.011/README.md.
+
+Live GitHub checks on 2026-12-08: submission issue #11082 OPEN (icebox), prior
+import PR #11086 CLOSED and unmerged. Continue in the existing issue; no acceptance
+or invitation to import is inferred. Native Greek review remains needed.
+
+Local source/outline/shaping and publication-build checks are separate from a
+full Google Fonts package run. No new full-package QA pass, resolution of the
+historical NAM/tofu issue or Google Fonts API availability is claimed.
+The historical 16 FAIL/WARN counts below do not describe 1.011.
+The v1.0.0 tag, 1.000 release assets and historical OTFs remain unchanged.
+
+HISTORICAL 1.006 PUBLICATION AND EARLIER RECORDS FOLLOW
+All statements below describe the explicitly dated historical versions.
+
 Nambli — current project version 1.006; not included in Google Fonts
 
 CURRENT STATUS — 2026-12-04

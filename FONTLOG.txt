@@ -1,4 +1,24 @@
 Nambli font project
+2026-12-08 - 1.011 - current project and website update
+Twelve styles; 1,074 encoded characters and 1,102 glyphs per style. All 1.006
+codepoints retained; U+0252 turned alpha added. Further outline/node cleanup,
+rounded joins/terminals, Latin/IPA/Greek/Cyrillic shape and proportion revisions,
+and targeted punctuation/currency/diacritic work. Advance widths were adjusted
+where needed; existing kerning pair values retained. Original m/n design and
+baseline/x-height alignment preserved without added global overshoot.
+
+Final 1.010 to 1.011 pass: selected comma variant 10 applied to 30 symbols in all 12
+faces, covering punctuation, curly quotes, modifiers, combining comma marks,
+and Latvian/Romanian derivatives. The other 1,072 glyph outlines and metrics
+per face remain exact versus 1.010. Complete family inventory includes the
+unencoded glyphs; no additional comma derivative was found.
+
+Current editable sources: sources/ufos. TTF/WOFF2 and packages:
+fonts/candidates/1.011. Changelog/evidence: documentation/publication-1.011.
+No new release tag or OTF; historical v1.0.0 files preserved. Submission #11082
+remains open in the icebox; prior import PR #11086 is closed. Local checks are
+not a new full Google Fonts package QA pass or catalog acceptance.
+
 2026-12-04 — 1.006 — current project and website update
 Published current editable UFOs and the twelve TTF/WOFF2 styles separately
 from the preserved v1.0.0 tag, legacy 1.000 directories and supplementary OTFs.

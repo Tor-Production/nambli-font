@@ -1,0 +1,68 @@
+{
+  "version": "1.011",
+  "scope": "Portable summaries of original approved local audits. Original reports are represented by SHA-256; historical construction trees are not distributed. Canonical sources and build verification are reproduced separately.",
+  "artifacts": [
+    {
+      "artifact": "exact-source-validation.json",
+      "originalSHA256": "381ddbf2ad61e58894a99aed85ea3565819acc28e9b5f33d40dfaf19ce75eb57",
+      "status": "PASS",
+      "scope": "Exact compiled quadratic outlines, metrics, glyph order, cmap, textual GDEF/GSUB/GPOS, kerning and metadata versus editable sources.",
+      "glyphsCompared": 13224,
+      "faceCount": 12
+    },
+    {
+      "artifact": "final-integration-audit.json",
+      "originalSHA256": "e2b22805bf352975208f9f829b45985773fd2434e6e90ad81ff4224fe9e13ed4",
+      "status": "PASS",
+      "scope": "Actual selected archive geometry; all comma family contours and retained letter bodies; direct native GPOS comma-below; canonical NFC/NFD and direct U+0313 mkmk shaping; structural native checks.",
+      "faceCount": 12
+    },
+    {
+      "artifact": "final-request-coverage-audit.json",
+      "originalSHA256": "3356469d297cb8b80667bca7fe78607dba21ec72ffb0f9ac9e94a5b0319dbeb4",
+      "status": "PASS",
+      "scope": "Selected comma and every inventoried family member; native nodes/flags/contours and metrics; complete cmap and order; unrelated exact outlines/metrics and semantic base GPOS attachments; explicit families, canonical dependencies and strict baseline aliases; immutable baseline and construction hash checks.",
+      "directRequestedComparisons": 192,
+      "familyRequestedComparisons": 360,
+      "faceCount": 12
+    },
+    {
+      "artifact": "mark-stacking-audit.json",
+      "originalSHA256": "aaca966841c73f5cffe76cc4afb37ce6e23d028ea7669846b6774a8d067a2162",
+      "status": "PASS",
+      "faceCount": 12,
+      "failureCount": 0
+    },
+    {
+      "artifact": "outline-layout-validation.json",
+      "originalSHA256": "630fb5f8cc3598120fbf19bb9e4451d4b49361dc1c9319711791d666f60cec8f",
+      "status": "PASS",
+      "scope": "All compiled glyphs: finite/closed outlines, crossings, zero-length and zero-area contours, clipping, cmap and normalization. Curvature flags are review leads, not automatic proof of an unwanted corner.",
+      "faceCount": 12
+    },
+    {
+      "artifact": "review-generation.json",
+      "originalSHA256": "02b0f46b36c5d9cbf865acd5c72a33b66b5049b72810a09e6decfff160309a53",
+      "status": "PASS",
+      "semanticChangeDefinition": "Actual compiled outline/point representation, advance/left bearing, or mark-attachment difference. Same-form node simplification is intentionally included.",
+      "counts": {
+        "unicode": 1074,
+        "unencoded": 28,
+        "changedUnicode": 30,
+        "changedUnencoded": 0,
+        "addedUnicode": 0,
+        "requested": 30
+      }
+    },
+    {
+      "artifact": "inventory/comma-family-inventory.json",
+      "originalSHA256": "60e7ba17b633d73d0a8a72b0e673f4547a5a807b1515748b71171e1f636c2ce4",
+      "status": "COMPLETE",
+      "expectedGlyphCount": 30,
+      "method": "All native glyph contours searched after unslant, independent axis normalization, translation, and 8 rotations/reflections; native comma and comma-below seeds; normalized sampled Hausdorff acceptance<=0.025; review band<=0.045. 128 arclength samples after 0.05-unit flattening. This detects complete isolated motifs, not arbitrary connected subpaths. Semantic inventory and all unencoded glyphs audited separately.",
+      "faceCount": 12,
+      "missingCount": 0,
+      "unexpectedCount": 0
+    }
+  ]
+}

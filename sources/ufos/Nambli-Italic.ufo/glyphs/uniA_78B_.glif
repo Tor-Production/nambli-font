@@ -4,27 +4,20 @@
   <unicode hex="A78B"/>
   <outline>
     <contour>
-      <point x="154" y="228" type="line"/>
-      <point x="153" y="222"/>
-      <point x="148" y="205"/>
-      <point x="142" y="198" type="qcurve"/>
-      <point x="136" y="191"/>
-      <point x="118" y="185"/>
-      <point x="99" y="186"/>
-      <point x="85" y="194"/>
-      <point x="80" y="208"/>
-      <point x="82" y="222"/>
-      <point x="83" y="228" type="qcurve"/>
-      <point x="166" y="698" type="line"/>
-      <point x="167" y="704"/>
-      <point x="170" y="718"/>
-      <point x="179" y="732"/>
-      <point x="198" y="740"/>
-      <point x="218" y="740"/>
-      <point x="234" y="733"/>
-      <point x="240" y="720"/>
-      <point x="238" y="704"/>
-      <point x="237" y="698" type="qcurve"/>
+      <point x="82" y="221" type="qcurve" smooth="yes"/>
+      <point x="167" y="705" type="line" smooth="yes"/>
+      <point x="170" y="720"/>
+      <point x="194" y="741"/>
+      <point x="209" y="740" type="qcurve"/>
+      <point x="224" y="740"/>
+      <point x="241" y="720"/>
+      <point x="238" y="705" type="qcurve" smooth="yes"/>
+      <point x="153" y="221" type="line" smooth="yes"/>
+      <point x="150" y="206"/>
+      <point x="126" y="185"/>
+      <point x="111" y="185" type="qcurve" smooth="yes"/>
+      <point x="96" y="185"/>
+      <point x="79" y="206"/>
     </contour>
   </outline>
   <lib>

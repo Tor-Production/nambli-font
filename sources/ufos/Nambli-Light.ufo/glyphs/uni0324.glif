@@ -3,40 +3,32 @@
   <unicode hex="0324"/>
   <outline>
     <contour>
-      <point x="-65" y="-105" type="qcurve"/>
-      <point x="-65" y="-112"/>
-      <point x="-71" y="-124"/>
-      <point x="-83" y="-130"/>
-      <point x="-90" y="-130" type="qcurve"/>
-      <point x="-97" y="-130"/>
-      <point x="-109" y="-124"/>
-      <point x="-115" y="-112"/>
-      <point x="-115" y="-105" type="qcurve"/>
-      <point x="-115" y="-98"/>
-      <point x="-109" y="-86"/>
-      <point x="-97" y="-80"/>
-      <point x="-90" y="-80" type="qcurve"/>
-      <point x="-83" y="-80"/>
-      <point x="-71" y="-86"/>
-      <point x="-65" y="-98"/>
+      <point x="-65" y="-105" type="qcurve" smooth="yes"/>
+      <point x="-65" y="-115"/>
+      <point x="-80" y="-130"/>
+      <point x="-90" y="-130" type="qcurve" smooth="yes"/>
+      <point x="-100" y="-130"/>
+      <point x="-115" y="-115"/>
+      <point x="-115" y="-105" type="qcurve" smooth="yes"/>
+      <point x="-115" y="-95"/>
+      <point x="-100" y="-80"/>
+      <point x="-90" y="-80" type="qcurve" smooth="yes"/>
+      <point x="-80" y="-80"/>
+      <point x="-65" y="-95"/>
     </contour>
     <contour>
-      <point x="115" y="-105" type="qcurve"/>
-      <point x="115" y="-112"/>
-      <point x="109" y="-124"/>
-      <point x="97" y="-130"/>
-      <point x="90" y="-130" type="qcurve"/>
-      <point x="83" y="-130"/>
-      <point x="71" y="-124"/>
-      <point x="65" y="-112"/>
-      <point x="65" y="-105" type="qcurve"/>
-      <point x="65" y="-98"/>
-      <point x="71" y="-86"/>
-      <point x="83" y="-80"/>
-      <point x="90" y="-80" type="qcurve"/>
-      <point x="97" y="-80"/>
-      <point x="109" y="-86"/>
-      <point x="115" y="-98"/>
+      <point x="115" y="-105" type="qcurve" smooth="yes"/>
+      <point x="115" y="-115"/>
+      <point x="100" y="-130"/>
+      <point x="90" y="-130" type="qcurve" smooth="yes"/>
+      <point x="80" y="-130"/>
+      <point x="65" y="-115"/>
+      <point x="65" y="-105" type="qcurve" smooth="yes"/>
+      <point x="65" y="-95"/>
+      <point x="80" y="-80"/>
+      <point x="90" y="-80" type="qcurve" smooth="yes"/>
+      <point x="100" y="-80"/>
+      <point x="115" y="-95"/>
     </contour>
   </outline>
   <lib>
