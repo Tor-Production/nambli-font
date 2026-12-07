@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni03A1" format="2">
+  <advance width="551"/>
+  <unicode hex="03A1"/>
+  <outline>
+    <contour>
+      <point x="46" y="50" type="qcurve" smooth="yes"/>
+      <point x="46" y="690" type="line" smooth="yes"/>
+      <point x="46" y="711"/>
+      <point x="75" y="740"/>
+      <point x="96" y="740" type="qcurve" smooth="yes"/>
+      <point x="290" y="740" type="line" smooth="yes"/>
+      <point x="335" y="740"/>
+      <point x="412" y="707"/>
+      <point x="472" y="647"/>
+      <point x="505" y="570"/>
+      <point x="505" y="525" type="qcurve" smooth="yes"/>
+      <point x="505" y="480"/>
+      <point x="472" y="403"/>
+      <point x="412" y="343"/>
+      <point x="335" y="310"/>
+      <point x="290" y="310" type="qcurve" smooth="yes"/>
+      <point x="151" y="310" type="line" smooth="yes"/>
+      <point x="146" y="310"/>
+      <point x="146" y="305" type="qcurve" smooth="yes"/>
+      <point x="146" y="50" type="line" smooth="yes"/>
+      <point x="146" y="29"/>
+      <point x="117" y="0"/>
+      <point x="96" y="0" type="qcurve" smooth="yes"/>
+      <point x="75" y="0"/>
+      <point x="46" y="29"/>
+    </contour>
+    <contour>
+      <point x="151" y="410" type="qcurve" smooth="yes"/>
+      <point x="290" y="410" type="line" smooth="yes"/>
+      <point x="322" y="410"/>
+      <point x="374" y="441"/>
+      <point x="405" y="493"/>
+      <point x="405" y="525" type="qcurve" smooth="yes"/>
+      <point x="405" y="557"/>
+      <point x="374" y="609"/>
+      <point x="322" y="640"/>
+      <point x="290" y="640" type="qcurve" smooth="yes"/>
+      <point x="151" y="640" type="line" smooth="yes"/>
+      <point x="146" y="640"/>
+      <point x="146" y="635" type="qcurve" smooth="yes"/>
+      <point x="146" y="415" type="line" smooth="yes"/>
+      <point x="146" y="410"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.nambli.snapshot.leftSideBearing</key>
+      <integer>46</integer>
+    </dict>
+  </lib>
+</glyph>

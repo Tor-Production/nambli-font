@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0397" format="2">
+  <advance width="684"/>
+  <unicode hex="0397"/>
+  <outline>
+    <contour>
+      <point x="538" y="50" type="qcurve" smooth="yes"/>
+      <point x="538" y="316" type="line" smooth="yes"/>
+      <point x="538" y="321"/>
+      <point x="533" y="321" type="qcurve" smooth="yes"/>
+      <point x="151" y="321" type="line" smooth="yes"/>
+      <point x="146" y="321"/>
+      <point x="146" y="316" type="qcurve" smooth="yes"/>
+      <point x="146" y="50" type="line" smooth="yes"/>
+      <point x="146" y="29"/>
+      <point x="117" y="0"/>
+      <point x="96" y="0" type="qcurve" smooth="yes"/>
+      <point x="75" y="0"/>
+      <point x="46" y="29"/>
+      <point x="46" y="50" type="qcurve" smooth="yes"/>
+      <point x="46" y="690" type="line" smooth="yes"/>
+      <point x="46" y="711"/>
+      <point x="75" y="740"/>
+      <point x="96" y="740" type="qcurve" smooth="yes"/>
+      <point x="117" y="740"/>
+      <point x="146" y="711"/>
+      <point x="146" y="690" type="qcurve" smooth="yes"/>
+      <point x="146" y="424" type="line" smooth="yes"/>
+      <point x="146" y="419"/>
+      <point x="151" y="419" type="qcurve" smooth="yes"/>
+      <point x="533" y="419" type="line" smooth="yes"/>
+      <point x="538" y="419"/>
+      <point x="538" y="424" type="qcurve" smooth="yes"/>
+      <point x="538" y="690" type="line" smooth="yes"/>
+      <point x="538" y="711"/>
+      <point x="567" y="740"/>
+      <point x="588" y="740" type="qcurve" smooth="yes"/>
+      <point x="609" y="740"/>
+      <point x="638" y="711"/>
+      <point x="638" y="690" type="qcurve" smooth="yes"/>
+      <point x="638" y="50" type="line" smooth="yes"/>
+      <point x="638" y="29"/>
+      <point x="609" y="0"/>
+      <point x="588" y="0" type="qcurve" smooth="yes"/>
+      <point x="567" y="0"/>
+      <point x="538" y="29"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.nambli.snapshot.leftSideBearing</key>
+      <integer>46</integer>
+    </dict>
+  </lib>
+</glyph>

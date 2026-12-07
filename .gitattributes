@@ -3,3 +3,11 @@
 *.otf binary
 *.woff2 binary
 *.png binary
+# Preserve exact exported review bytes and the unmodified third-party license.
+documentation/owner-refinement-1.006/review/** -text whitespace=cr-at-eol
+documentation/owner-refinement-1.006/review/fonts/Comfortaa-OFL.txt whitespace=cr-at-eol,-blank-at-eol
+
+# Preserve exact 1.011 package and portable review bytes across platforms.
+fonts/candidates/1.011/** -text whitespace=cr-at-eol
+documentation/owner-refinement-1.011/review/** -text whitespace=cr-at-eol
+documentation/owner-refinement-1.011/review/licenses/Comfortaa-OFL.txt whitespace=cr-at-eol,-blank-at-eol

@@ -3,26 +3,18 @@
   <unicode hex="0307"/>
   <outline>
     <contour>
-      <point x="17" y="94" type="qcurve"/>
-      <point x="15" y="84"/>
-      <point x="5" y="67"/>
-      <point x="-11" y="55"/>
-      <point x="-29" y="47"/>
-      <point x="-38" y="47" type="qcurve"/>
-      <point x="-48" y="47"/>
-      <point x="-64" y="55"/>
-      <point x="-74" y="67"/>
-      <point x="-79" y="84"/>
-      <point x="-77" y="94" type="qcurve"/>
-      <point x="-75" y="104"/>
-      <point x="-65" y="121"/>
-      <point x="-50" y="133"/>
-      <point x="-32" y="141"/>
-      <point x="-22" y="141" type="qcurve"/>
-      <point x="-12" y="141"/>
-      <point x="3" y="133"/>
-      <point x="14" y="121"/>
-      <point x="18" y="104"/>
+      <point x="140" y="794" type="qcurve" smooth="yes"/>
+      <point x="137" y="775"/>
+      <point x="104" y="747"/>
+      <point x="85" y="747" type="qcurve" smooth="yes"/>
+      <point x="65" y="747"/>
+      <point x="43" y="775"/>
+      <point x="46" y="794" type="qcurve" smooth="yes"/>
+      <point x="49" y="813"/>
+      <point x="82" y="841"/>
+      <point x="101" y="841" type="qcurve" smooth="yes"/>
+      <point x="121" y="841"/>
+      <point x="143" y="813"/>
     </contour>
   </outline>
   <lib>

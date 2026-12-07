@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "rawInputUnchanged": true,
+  "faces": [
+    {
+      "status": "PASS",
+      "face": "Nambli-Bold",
+      "changedGlyphs": [],
+      "elapsedSeconds": 20.45,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-BoldItalic",
+      "changedGlyphs": [],
+      "elapsedSeconds": 20.44,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-ExtraBold",
+      "changedGlyphs": [],
+      "elapsedSeconds": 20.44,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-ExtraBoldItalic",
+      "changedGlyphs": [],
+      "elapsedSeconds": 21.14,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-Italic",
+      "changedGlyphs": [],
+      "elapsedSeconds": 21.3,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-Light",
+      "changedGlyphs": [],
+      "elapsedSeconds": 22.22,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-LightItalic",
+      "changedGlyphs": [],
+      "elapsedSeconds": 22.55,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-Medium",
+      "changedGlyphs": [],
+      "elapsedSeconds": 22.28,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-MediumItalic",
+      "changedGlyphs": [],
+      "elapsedSeconds": 22.19,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-Regular",
+      "changedGlyphs": [],
+      "elapsedSeconds": 22.48,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-SemiBold",
+      "changedGlyphs": [],
+      "elapsedSeconds": 22.12,
+      "screened": 3
+    },
+    {
+      "status": "PASS",
+      "face": "Nambli-SemiBoldItalic",
+      "changedGlyphs": [],
+      "elapsedSeconds": 22.42,
+      "screened": 3
+    }
+  ],
+  "failures": [],
+  "scope": "Conditional structural cleanup of changed glyphs. Clean glyphs retain exact points; all contours within repaired glyphs may be recompiled within the two-unit whole-outline bound.",
+  "screenedGlyphInstances": 36,
+  "repairedGlyphInstances": 0,
+  "structuralRepairGlyphInstances": 0,
+  "representationOnlyNormalizedGlyphInstances": 0,
+  "maximumMeasuredBoundaryMovement": 0.0,
+  "allMetadataUnchanged": true,
+  "allCleanGlyphPointsUnchanged": true,
+  "allRawSourcesUnchanged": true
+}

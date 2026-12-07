@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni039A" format="2">
+  <advance width="614"/>
+  <unicode hex="039A"/>
+  <outline>
+    <contour>
+      <point x="46" y="50" type="qcurve" smooth="yes"/>
+      <point x="46" y="690" type="line" smooth="yes"/>
+      <point x="46" y="711"/>
+      <point x="75" y="740"/>
+      <point x="96" y="740" type="qcurve" smooth="yes"/>
+      <point x="117" y="740"/>
+      <point x="146" y="711"/>
+      <point x="146" y="690" type="qcurve" smooth="yes"/>
+      <point x="146" y="427" type="line" smooth="yes"/>
+      <point x="146" y="426"/>
+      <point x="149" y="425"/>
+      <point x="150" y="426" type="qcurve"/>
+      <point x="221" y="490" type="line"/>
+      <point x="221" y="490"/>
+      <point x="222" y="491" type="qcurve"/>
+      <point x="485" y="727" type="line" smooth="yes"/>
+      <point x="500" y="741"/>
+      <point x="541" y="739"/>
+      <point x="555" y="723" type="qcurve" smooth="yes"/>
+      <point x="569" y="708"/>
+      <point x="567" y="667"/>
+      <point x="551" y="653" type="qcurve" smooth="yes"/>
+      <point x="322" y="447" type="line"/>
+      <point x="319" y="443"/>
+      <point x="321" y="439" type="qcurve"/>
+      <point x="533" y="75" type="line" smooth="yes"/>
+      <point x="544" y="57"/>
+      <point x="533" y="17"/>
+      <point x="515" y="7" type="qcurve" smooth="yes"/>
+      <point x="497" y="-4"/>
+      <point x="457" y="7"/>
+      <point x="447" y="25" type="qcurve" smooth="yes"/>
+      <point x="245" y="371" type="line"/>
+      <point x="243" y="375"/>
+      <point x="239" y="372" type="qcurve"/>
+      <point x="150" y="291" type="line"/>
+      <point x="146" y="288"/>
+      <point x="146" y="283" type="qcurve" smooth="yes"/>
+      <point x="146" y="50" type="line" smooth="yes"/>
+      <point x="146" y="29"/>
+      <point x="117" y="0"/>
+      <point x="96" y="0" type="qcurve" smooth="yes"/>
+      <point x="75" y="0"/>
+      <point x="46" y="29"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.nambli.snapshot.leftSideBearing</key>
+      <integer>46</integer>
+    </dict>
+  </lib>
+</glyph>

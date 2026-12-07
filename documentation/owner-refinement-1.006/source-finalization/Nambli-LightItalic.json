@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "face": "Nambli-LightItalic",
+  "source": "sources\\refinement-1.006\\ufos\\Nambli-LightItalic.ufo",
+  "output": "sources\\refinement-1.006\\ufos-final\\Nambli-LightItalic.ufo",
+  "inputSHA256": "45c1beef68c413bd02f6656e3be663cf7893178dce8f664ca3605efe08d14692",
+  "inputUnchanged": true,
+  "screenedChangedGlyphs": [
+    "uni00F0",
+    "uni03AC",
+    "uni03B1"
+  ],
+  "untouchedGlyphCount": 1101,
+  "changedGlyphs": [],
+  "maximumAllowedBoundaryMovement": 2.0,
+  "crossingTolerances": [
+    0.25,
+    0.1,
+    0.05,
+    0.01
+  ],
+  "repairs": [],
+  "featuresUnchanged": true,
+  "metadataUnchanged": true,
+  "cleanGlyphPointRepresentationUnchanged": true,
+  "outlinePreservationScope": "Clean glyphs retain exact points. All contours inside a structurally repaired glyph may be recompiled within the two-unit whole-outline bound.",
+  "elapsedSeconds": 22.55
+}

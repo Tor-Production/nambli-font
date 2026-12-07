@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0396" format="2">
+  <advance width="660"/>
+  <unicode hex="0396"/>
+  <outline>
+    <contour>
+      <point x="104" y="740" type="qcurve" smooth="yes"/>
+      <point x="557" y="740" type="line" smooth="yes"/>
+      <point x="574" y="740"/>
+      <point x="600" y="723"/>
+      <point x="614" y="695"/>
+      <point x="613" y="664"/>
+      <point x="603" y="650" type="qcurve" smooth="yes"/>
+      <point x="218" y="118" type="line"/>
+      <point x="217" y="117"/>
+      <point x="218" y="114"/>
+      <point x="220" y="114" type="qcurve" smooth="yes"/>
+      <point x="556" y="114" type="line" smooth="yes"/>
+      <point x="580" y="114"/>
+      <point x="613" y="81"/>
+      <point x="613" y="57" type="qcurve" smooth="yes"/>
+      <point x="613" y="33"/>
+      <point x="580" y="0"/>
+      <point x="556" y="0" type="qcurve" smooth="yes"/>
+      <point x="103" y="0" type="line" smooth="yes"/>
+      <point x="86" y="0"/>
+      <point x="60" y="18"/>
+      <point x="46" y="45"/>
+      <point x="47" y="76"/>
+      <point x="57" y="90" type="qcurve" smooth="yes"/>
+      <point x="442" y="622" type="line"/>
+      <point x="443" y="623"/>
+      <point x="442" y="626"/>
+      <point x="440" y="626" type="qcurve" smooth="yes"/>
+      <point x="104" y="626" type="line" smooth="yes"/>
+      <point x="80" y="626"/>
+      <point x="47" y="659"/>
+      <point x="47" y="683" type="qcurve" smooth="yes"/>
+      <point x="47" y="707"/>
+      <point x="80" y="740"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.nambli.snapshot.leftSideBearing</key>
+      <integer>46</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0387" format="2">
+  <advance width="260"/>
+  <unicode hex="0387"/>
+  <outline>
+    <contour>
+      <point x="188" y="299" type="qcurve" smooth="yes"/>
+      <point x="184" y="278"/>
+      <point x="159" y="254"/>
+      <point x="127" y="246"/>
+      <point x="97" y="255"/>
+      <point x="81" y="279"/>
+      <point x="84" y="299" type="qcurve" smooth="yes"/>
+      <point x="88" y="320"/>
+      <point x="113" y="344"/>
+      <point x="145" y="352"/>
+      <point x="175" y="343"/>
+      <point x="191" y="319"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.nambli.snapshot.leftSideBearing</key>
+      <integer>82</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,1622 @@
+{
+  "status": "PASS",
+  "baseline": "1.005",
+  "candidate": "1.006",
+  "faces": [
+    {
+      "face": "Nambli-Bold",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 14.363636363636374
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                812
+              ]
+            ],
+            "verticalInkGap": 14.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 42.363636363636374
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                812
+              ]
+            ],
+            "verticalInkGap": 42
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1,
+          "caretSlopeRun": 0,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 700,
+          "usWidthClass": 5,
+          "fsSelection": 416
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "28ab0af37ad78abee3816ad4f3aff0578315497efefd1edee58c08778958cbbb",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-BoldItalic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 12.333333333333371
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -167,
+                809
+              ]
+            ],
+            "verticalInkGap": 12.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 41.33333333333337
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -167,
+                809
+              ]
+            ],
+            "verticalInkGap": 41
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1000,
+          "caretSlopeRun": 176,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 700,
+          "usWidthClass": 5,
+          "fsSelection": 417
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "aa674113081ea2ff956945a2c03bdcd192d24bc1a50460a35820464501d0dd1a",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-ExtraBold",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 4.2000000000000455
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                810
+              ]
+            ],
+            "verticalInkGap": 4.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 35.200000000000045
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                810
+              ]
+            ],
+            "verticalInkGap": 35
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1,
+          "caretSlopeRun": 0,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 800,
+          "usWidthClass": 5,
+          "fsSelection": 448
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "cca514112b485caa6cc6682d88d414b6f27c6702b32b1e666656c67e38626d7b",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-ExtraBoldItalic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 2.5
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -167,
+                808
+              ]
+            ],
+            "verticalInkGap": 3.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 34.5
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -167,
+                808
+              ]
+            ],
+            "verticalInkGap": 35
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1000,
+          "caretSlopeRun": 176,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 800,
+          "usWidthClass": 5,
+          "fsSelection": 385
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "5e8265cd69b2bc2661ee484c0f3ba949168a9ec6d95bd42b924f727f18ed0c5f",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-Italic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 34.799999999999955
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -166,
+                813
+              ]
+            ],
+            "verticalInkGap": 35.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 56.799999999999955
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -166,
+                813
+              ]
+            ],
+            "verticalInkGap": 57
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1000,
+          "caretSlopeRun": 176,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 400,
+          "usWidthClass": 5,
+          "fsSelection": 385
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "0054db615a6475a3dea07a618ba2a6a30ece71ad446275a05ebdc75fbab656a2",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-Light",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 49.25
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                818
+              ]
+            ],
+            "verticalInkGap": 49.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 67.25
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                818
+              ]
+            ],
+            "verticalInkGap": 67
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1,
+          "caretSlopeRun": 0,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 300,
+          "usWidthClass": 5,
+          "fsSelection": 448
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "7e613c946ebb833182222b81e29cfb061c9d5ecccd06c9c098ef0e1b588f34f7",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-LightItalic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 49.25
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -165,
+                816
+              ]
+            ],
+            "verticalInkGap": 49.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 67.25
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -165,
+                816
+              ]
+            ],
+            "verticalInkGap": 67
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1000,
+          "caretSlopeRun": 176,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 300,
+          "usWidthClass": 5,
+          "fsSelection": 385
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "bfd5cb577e66e91a8761bedb04319846f9b1d865db49ae374ad26dd2e09fc62c",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-Medium",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 25.799999999999955
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                814
+              ]
+            ],
+            "verticalInkGap": 26.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 50.799999999999955
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                814
+              ]
+            ],
+            "verticalInkGap": 51
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1,
+          "caretSlopeRun": 0,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 500,
+          "usWidthClass": 5,
+          "fsSelection": 448
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "dfce22392833588fb55a71b24b08f048f857ac19ef8c86a5a648fe3e3afe78d1",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-MediumItalic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 24.77777777777783
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -166,
+                812
+              ]
+            ],
+            "verticalInkGap": 25.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 49.77777777777783
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -166,
+                812
+              ]
+            ],
+            "verticalInkGap": 50
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1000,
+          "caretSlopeRun": 176,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 500,
+          "usWidthClass": 5,
+          "fsSelection": 385
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "38f04b440041f8f08797d8ec6729a6a77d9f0bdd05909c39f1c4579906312397",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-Regular",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 36.25
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                816
+              ]
+            ],
+            "verticalInkGap": 36.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 58.25
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                816
+              ]
+            ],
+            "verticalInkGap": 58
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1,
+          "caretSlopeRun": 0,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 400,
+          "usWidthClass": 5,
+          "fsSelection": 448
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "725e6dde73fda18c92b350f1a3d76bacee20322c6cefc76e7c090a98987b2a42",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-SemiBold",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 19.75
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -310,
+                813
+              ]
+            ],
+            "verticalInkGap": 20.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                767
+              ]
+            ],
+            "verticalInkGap": 46.75
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -310,
+                813
+              ]
+            ],
+            "verticalInkGap": 47
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1,
+          "caretSlopeRun": 0,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 600,
+          "usWidthClass": 5,
+          "fsSelection": 448
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "866061c1ebef32302565fad4e1cae300ad8ea2b67d62a79a1559ec19cef6d0f1",
+      "status": "PASS"
+    },
+    {
+      "face": "Nambli-SemiBoldItalic",
+      "changedGlyphs": [
+        "uni00F0",
+        "uni03AC",
+        "uni03B1"
+      ],
+      "unchangedGlyphs": 1098,
+      "changedAnchors": [
+        "uni00F0",
+        "uni03B1"
+      ],
+      "preservedTables": [
+        "cmap",
+        "GSUB",
+        "GDEF",
+        "kern",
+        "STAT",
+        "meta"
+      ],
+      "ethAboveMarkChecks": [
+        {
+          "text": "\u00f0\u030d",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 18.83333333333337
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni030D",
+                0,
+                0,
+                -166,
+                810
+              ]
+            ],
+            "verticalInkGap": 19.0
+          }
+        },
+        {
+          "text": "\u00f0\u0301",
+          "before": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -174,
+                767
+              ]
+            ],
+            "verticalInkGap": 44.83333333333337
+          },
+          "after": {
+            "shaping": [
+              [
+                "uni00F0",
+                620,
+                0,
+                0,
+                0
+              ],
+              [
+                "uni0301",
+                0,
+                0,
+                -166,
+                810
+              ]
+            ],
+            "verticalInkGap": 45
+          }
+        }
+      ],
+      "fullGposStructurePreservedExceptAllowedBaseCoordinates": true,
+      "preservedGlobalMetrics": {
+        "hhea": {
+          "ascent": 1200,
+          "descent": -400,
+          "lineGap": 0,
+          "caretSlopeRise": 1000,
+          "caretSlopeRun": 176,
+          "caretOffset": 0
+        },
+        "OS/2": {
+          "sTypoAscender": 1200,
+          "sTypoDescender": -400,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1200,
+          "usWinDescent": 400,
+          "sxHeight": 530,
+          "sCapHeight": 740,
+          "usWeightClass": 600,
+          "usWidthClass": 5,
+          "fsSelection": 385
+        }
+      },
+      "versionNameRecords": [
+        "Version 1.006",
+        "Version 1.006"
+      ],
+      "sha256": "96afcba8609ef91c7e34012d3b68e6c6a6fb74091ee0234ecb783594a597fd69",
+      "status": "PASS"
+    }
+  ],
+  "allowedChangedUnicode": [
+    "U+00F0",
+    "U+03AC",
+    "U+03B1"
+  ],
+  "etaAndEtaTonosPreserved": true,
+  "allOtherOutlinesAndMetricsPreserved": true
+}

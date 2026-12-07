@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "version": "1.011",
+  "sourceFiles": 13308,
+  "fontFiles": 24,
+  "faces": 12,
+  "glyphsCompared": 13224,
+  "encodedCharactersPerFace": 1074,
+  "glyphsPerFace": 1102,
+  "approvedTTFIdentity": "12 exact SHA-256 matches",
+  "losslessWOFF2": "12 coordinate/flag/metric/cmap/table comparisons passed",
+  "independentBuildEvidence": "24 exact reproduced binary hashes",
+  "freshRebuildSupplied": true,
+  "archives": {
+    "Nambli-1.011-Comparison.zip": "9f866868682ec479a7eb5e00d59bff7560236a7e3a4195699e01cdd9d283e024",
+    "Nambli-1.011-review.zip": "9715e301fa6d3dda951976a4419d0591033e1571e59ba234f3c1c3c8d319a634"
+  },
+  "reviewFiles": 5,
+  "nativeProofImages": 8,
+  "checks": [
+    "Exact canonical UFO file manifest",
+    "Approved TTF identity and version/repertoire",
+    "Independent 24-file reproducibility manifest",
+    "Lossless WOFF2 glyphs and tables",
+    "All 13224 glyphs/layout/metadata against canonical sources",
+    "Deterministic ZIP CRC, membership and bytes",
+    "Approved standalone review and native proof identities"
+  ]
+}

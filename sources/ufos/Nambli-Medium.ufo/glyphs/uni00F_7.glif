@@ -4,76 +4,48 @@
   <unicode hex="00F7"/>
   <outline>
     <contour>
-      <point x="120" y="266" type="line"/>
-      <point x="100" y="266"/>
-      <point x="94" y="267" type="qcurve"/>
-      <point x="84" y="270"/>
-      <point x="78" y="278" type="qcurve"/>
-      <point x="68" y="291"/>
-      <point x="68" y="310" type="qcurve"/>
-      <point x="68" y="329"/>
-      <point x="78" y="342" type="qcurve"/>
-      <point x="84" y="350"/>
-      <point x="94" y="353" type="qcurve"/>
-      <point x="100" y="354"/>
-      <point x="120" y="354" type="qcurve"/>
-      <point x="500" y="354" type="line"/>
-      <point x="520" y="354"/>
-      <point x="526" y="353" type="qcurve"/>
-      <point x="536" y="350"/>
-      <point x="542" y="342" type="qcurve"/>
-      <point x="552" y="329"/>
-      <point x="552" y="310" type="qcurve"/>
-      <point x="552" y="291"/>
-      <point x="542" y="278" type="qcurve"/>
-      <point x="536" y="270"/>
-      <point x="526" y="267" type="qcurve"/>
-      <point x="520" y="266"/>
-      <point x="500" y="266" type="qcurve"/>
+      <point x="107" y="356" type="qcurve" smooth="yes"/>
+      <point x="513" y="356" type="line" smooth="yes"/>
+      <point x="532" y="356"/>
+      <point x="559" y="329"/>
+      <point x="559" y="310" type="qcurve" smooth="yes"/>
+      <point x="559" y="291"/>
+      <point x="532" y="264"/>
+      <point x="513" y="264" type="qcurve" smooth="yes"/>
+      <point x="107" y="264" type="line" smooth="yes"/>
+      <point x="88" y="264"/>
+      <point x="61" y="291"/>
+      <point x="61" y="310" type="qcurve" smooth="yes"/>
+      <point x="61" y="329"/>
+      <point x="88" y="356"/>
     </contour>
     <contour>
-      <point x="355" y="103" type="qcurve"/>
-      <point x="355" y="94"/>
-      <point x="348" y="77"/>
-      <point x="336" y="65"/>
-      <point x="319" y="58"/>
-      <point x="310" y="58" type="qcurve"/>
-      <point x="301" y="58"/>
-      <point x="284" y="65"/>
-      <point x="272" y="77"/>
-      <point x="265" y="94"/>
-      <point x="265" y="103" type="qcurve"/>
-      <point x="265" y="112"/>
-      <point x="272" y="129"/>
-      <point x="284" y="141"/>
-      <point x="301" y="148"/>
-      <point x="310" y="148" type="qcurve"/>
-      <point x="319" y="148"/>
-      <point x="336" y="141"/>
-      <point x="348" y="129"/>
-      <point x="355" y="112"/>
+      <point x="354" y="103" type="qcurve" smooth="yes"/>
+      <point x="354" y="85"/>
+      <point x="328" y="59"/>
+      <point x="310" y="59" type="qcurve" smooth="yes"/>
+      <point x="292" y="59"/>
+      <point x="266" y="85"/>
+      <point x="266" y="103" type="qcurve" smooth="yes"/>
+      <point x="266" y="121"/>
+      <point x="292" y="147"/>
+      <point x="310" y="147" type="qcurve" smooth="yes"/>
+      <point x="328" y="147"/>
+      <point x="354" y="121"/>
     </contour>
     <contour>
-      <point x="355" y="517" type="qcurve"/>
-      <point x="355" y="508"/>
-      <point x="348" y="491"/>
-      <point x="336" y="479"/>
-      <point x="319" y="472"/>
-      <point x="310" y="472" type="qcurve"/>
-      <point x="301" y="472"/>
-      <point x="284" y="479"/>
-      <point x="272" y="491"/>
-      <point x="265" y="508"/>
-      <point x="265" y="517" type="qcurve"/>
-      <point x="265" y="526"/>
-      <point x="272" y="543"/>
-      <point x="284" y="555"/>
-      <point x="301" y="562"/>
-      <point x="310" y="562" type="qcurve"/>
-      <point x="319" y="562"/>
-      <point x="336" y="555"/>
-      <point x="348" y="543"/>
-      <point x="355" y="526"/>
+      <point x="354" y="517" type="qcurve" smooth="yes"/>
+      <point x="354" y="499"/>
+      <point x="328" y="473"/>
+      <point x="310" y="473" type="qcurve" smooth="yes"/>
+      <point x="292" y="473"/>
+      <point x="266" y="499"/>
+      <point x="266" y="517" type="qcurve" smooth="yes"/>
+      <point x="266" y="535"/>
+      <point x="292" y="561"/>
+      <point x="310" y="561" type="qcurve" smooth="yes"/>
+      <point x="328" y="561"/>
+      <point x="354" y="535"/>
     </contour>
   </outline>
   <lib>

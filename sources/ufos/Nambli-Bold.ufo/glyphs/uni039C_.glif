@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni039C" format="2">
+  <advance width="768"/>
+  <unicode hex="039C"/>
+  <outline>
+    <contour>
+      <point x="46" y="67" type="qcurve" smooth="yes"/>
+      <point x="46" y="674" type="line" smooth="yes"/>
+      <point x="46" y="697"/>
+      <point x="71" y="729"/>
+      <point x="110" y="743"/>
+      <point x="150" y="733"/>
+      <point x="164" y="715" type="qcurve" smooth="yes"/>
+      <point x="381" y="441" type="line" smooth="yes"/>
+      <point x="384" y="437"/>
+      <point x="387" y="441" type="qcurve" smooth="yes"/>
+      <point x="604" y="715" type="line" smooth="yes"/>
+      <point x="618" y="733"/>
+      <point x="658" y="743"/>
+      <point x="697" y="729"/>
+      <point x="722" y="697"/>
+      <point x="722" y="674" type="qcurve" smooth="yes"/>
+      <point x="722" y="67" type="line" smooth="yes"/>
+      <point x="722" y="40"/>
+      <point x="683" y="1"/>
+      <point x="656" y="1" type="qcurve" smooth="yes"/>
+      <point x="629" y="1"/>
+      <point x="590" y="40"/>
+      <point x="590" y="67" type="qcurve" smooth="yes"/>
+      <point x="590" y="479" type="line" smooth="yes"/>
+      <point x="590" y="480"/>
+      <point x="588" y="481"/>
+      <point x="587" y="480" type="qcurve"/>
+      <point x="436" y="289" type="line" smooth="yes"/>
+      <point x="423" y="273"/>
+      <point x="384" y="262"/>
+      <point x="345" y="273"/>
+      <point x="332" y="289" type="qcurve" smooth="yes"/>
+      <point x="181" y="480" type="line"/>
+      <point x="180" y="481"/>
+      <point x="178" y="480"/>
+      <point x="178" y="479" type="qcurve" smooth="yes"/>
+      <point x="178" y="67" type="line" smooth="yes"/>
+      <point x="178" y="40"/>
+      <point x="139" y="1"/>
+      <point x="112" y="1" type="qcurve" smooth="yes"/>
+      <point x="85" y="1"/>
+      <point x="46" y="40"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.nambli.snapshot.leftSideBearing</key>
+      <integer>46</integer>
+    </dict>
+  </lib>
+</glyph>
